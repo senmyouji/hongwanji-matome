@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:00:31",
+ "updated": "2026-12-03T04:00:31",
  "items": [
   {
    "行": 362,
@@ -214,18 +214,6 @@
    "tid": "359"
   },
   {
-   "行": 185,
-   "cat": "houwa",
-   "post_date": "2026-12-01",
-   "pref": "茨城県",
-   "city": "那珂市",
-   "temple": "上宮寺",
-   "title": "施設にて",
-   "url": "https://jyouguji.org/news.html",
-   "desc": "",
-   "tid": "185"
-  },
-  {
    "行": 17,
    "cat": "houkoku",
    "post_date": "2026-12-01",
@@ -424,18 +412,6 @@
    "url": "https://www.sairinji.net/",
    "desc": "",
    "tid": "555"
-  },
-  {
-   "行": 511,
-   "cat": "houkoku",
-   "post_date": "2026-11-30",
-   "pref": "奈良県",
-   "city": "香芝市",
-   "temple": "無量寺",
-   "title": "第73回無量寺ゴルフコンペ",
-   "url": "http://muryo-ji.jp/blog/%e9%9f%bf%e6%b5%81%e4%bc%9a%e7%84%a1%e9%87%8f%e5%af%ba%e7%a5%ad%e3%82%8a%e6%89%93%e3%81%a1%e4%b8%8a%e3%81%92-4999.html",
-   "desc": "",
-   "tid": "511"
   },
   {
    "行": 451,
@@ -1201,18 +1177,6 @@
    "tid": "59"
   },
   {
-   "行": 401,
-   "cat": "houkoku",
-   "post_date": "2026-11-23",
-   "pref": "大阪府",
-   "city": "豊中市",
-   "temple": "西法寺",
-   "title": "おてらであそぼ（第22回）",
-   "url": "https://saihou-ji.or.jp/",
-   "desc": "子どものための境内遊び場企画『おてらであそぼ』第22回を11月21日に実施した",
-   "tid": "401"
-  },
-  {
    "行": 36,
    "cat": "houwa",
    "post_date": "2026-11-23",
@@ -1466,18 +1430,6 @@
    "url": "https://shofukuji.org/event/",
    "desc": "3年ぶりにオカリナ奏者のリサイタルが行われた仏教婦人会の親睦の集い",
    "tid": "621"
-  },
-  {
-   "行": 36,
-   "cat": "houwa",
-   "post_date": "2026-11-18",
-   "pref": "鹿児島県",
-   "city": "肝属郡肝付町",
-   "temple": "西方寺",
-   "title": "報恩講を終えて 〜私たちのいのちを支える、阿弥陀さまの「大丈夫」〜",
-   "url": "https://k-saihouji.or.jp/news/",
-   "desc": "報恩講のお荘厳を片付けながら、阿弥陀さまに支えられる日々の言葉について思いを巡らせた法話",
-   "tid": "36"
   },
   {
    "行": 165,
@@ -2099,30 +2051,6 @@
    "url": "http://namosquare.org/onstage/onstage.html",
    "desc": "寺報11月号。老いによる体の不調を嘆く日々のなかに、老いることの有り難さを見いだしていく随想を載せる。",
    "tid": "405"
-  },
-  {
-   "行": 372,
-   "cat": "houkoku",
-   "post_date": "2026-11-02",
-   "pref": "大阪府",
-   "city": "大阪市生野区",
-   "temple": "光明寺",
-   "title": "今日のヨガ",
-   "url": "https://komyog.com/",
-   "desc": "寺のヨガ教室に初参加の男性も加わった日の活動報告",
-   "tid": "372"
-  },
-  {
-   "行": 272,
-   "cat": "houwa",
-   "post_date": "2026-11-02",
-   "pref": "",
-   "city": "名古屋市中区",
-   "temple": "宗圓寺",
-   "title": "如来というのは 形ではないのです 声なのです",
-   "url": "https://soenji.blogspot.com/",
-   "desc": "",
-   "tid": "272"
   },
   {
    "行": 661,
