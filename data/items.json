@@ -1,6 +1,234 @@
 {
- "updated": "2026-12-03T04:00:31",
+ "updated": "2026-12-04T04:00:32",
  "items": [
+  {
+   "行": 741,
+   "cat": "event",
+   "post_date": "2026-12-03",
+   "pref": "広島県",
+   "city": "東広島市",
+   "temple": "天龍寺",
+   "title": "演奏会",
+   "url": "http://tenryuji-hiroshima.com/event/index.php",
+   "desc": "",
+   "event_date": "2027-05-03",
+   "tid": "741"
+  },
+  {
+   "行": 176,
+   "cat": "event",
+   "post_date": "2026-12-03",
+   "pref": "千葉県",
+   "city": "柏市",
+   "temple": "西方寺",
+   "title": "新年の集い",
+   "url": "https://saiho-ji.org/wp/",
+   "desc": "",
+   "event_date": "2027-01-03",
+   "tid": "176"
+  },
+  {
+   "行": 121,
+   "cat": "event",
+   "post_date": "2026-12-03",
+   "pref": "東京都",
+   "city": "調布市",
+   "temple": "光徳寺",
+   "title": "門信徒会館正月会",
+   "url": "http://www.koutokuji.jp/infomation.htm",
+   "desc": "",
+   "event_date": "2027-01-02",
+   "tid": "121"
+  },
+  {
+   "行": 143,
+   "cat": "event",
+   "post_date": "2026-12-03",
+   "pref": "",
+   "city": "川崎市宮前区",
+   "temple": "浄照寺",
+   "title": "令和9年行事案内",
+   "url": "https://sankakuzan.com/news.html",
+   "desc": "令和9年の法話会と正信偈講座の日程案内",
+   "event_date": "2027-01-01",
+   "event_until": "2027-12-31",
+   "tid": "143"
+  },
+  {
+   "行": 29,
+   "cat": "event",
+   "post_date": "2026-12-03",
+   "pref": "北海道",
+   "city": "江別市",
+   "temple": "真願寺",
+   "title": "御命日法要と住職講座とイスヨガご案内",
+   "url": "https://singanji.com/archives/1687.html",
+   "desc": "",
+   "event_date": "2026-12-13",
+   "tid": "29"
+  },
+  {
+   "行": 342,
+   "cat": "event",
+   "post_date": "2026-12-03",
+   "pref": "滋賀県",
+   "city": "大津市",
+   "temple": "本福寺",
+   "title": "本福寺歴史講座～堅田歴史探求vol.9～",
+   "url": "https://honpukuji.com/",
+   "desc": "堅田の歴史を探訪する文化講座の第9回。12月12日午後2時から開催",
+   "event_date": "2026-12-12",
+   "tid": "342"
+  },
+  {
+   "行": 29,
+   "cat": "event",
+   "post_date": "2026-12-03",
+   "pref": "北海道",
+   "city": "江別市",
+   "temple": "真願寺",
+   "title": "しんがんじゆかり食堂 12月11日開催ご案内",
+   "url": "https://singanji.com/archives/1687.html",
+   "desc": "",
+   "event_date": "2026-12-11",
+   "tid": "29"
+  },
+  {
+   "行": 873,
+   "cat": "houkoku",
+   "post_date": "2026-12-03",
+   "pref": "福岡県",
+   "city": "宗像市",
+   "temple": "西教寺",
+   "title": "先日の報恩講のお荘厳とお供えです。",
+   "url": "https://munakata-saikyouji.jp/",
+   "desc": "",
+   "tid": "873"
+  },
+  {
+   "行": 581,
+   "cat": "houkoku",
+   "post_date": "2026-12-03",
+   "pref": "兵庫県",
+   "city": "川西市",
+   "temple": "浄福寺",
+   "title": "境内に、かわいらしいお客さんがやってきました",
+   "url": "https://jofukuji.net/category/blog/",
+   "desc": "",
+   "tid": "581"
+  },
+  {
+   "行": 390,
+   "cat": "houkoku",
+   "post_date": "2026-12-03",
+   "pref": "大阪府",
+   "city": "大阪市浪速区",
+   "temple": "願泉寺",
+   "title": "天王寺楽所雅亮会の第54回雅楽公演会",
+   "url": "https://www.gansenjiosaka.com/",
+   "desc": "住職が理事長を務める雅楽会の公演が大阪フェスティバルホールで盛況に終わった",
+   "tid": "390"
+  },
+  {
+   "行": 1193,
+   "cat": "houkoku",
+   "post_date": "2026-12-03",
+   "pref": "兵庫県",
+   "city": "豊岡市",
+   "temple": "勝林寺",
+   "title": "どすん 2026-12",
+   "url": "https://xn--phry5s2uj.net/",
+   "desc": "",
+   "tid": "1193"
+  },
+  {
+   "行": 1067,
+   "cat": "houwa",
+   "post_date": "2026-12-03",
+   "pref": "富山県",
+   "city": "氷見市",
+   "temple": "乗福寺",
+   "title": "照らすのは 十方世界か 念仏の衆生か",
+   "url": "https://joufukuji.jimdofree.com/ブログ/",
+   "desc": "阿弥陀仏の光が迷いの闇を照らすという讃阿弥陀仏偈和讃を引いた法話",
+   "tid": "1067"
+  },
+  {
+   "行": 253,
+   "cat": "event",
+   "post_date": "2026-12-02",
+   "pref": "静岡県",
+   "city": "静岡市葵区",
+   "temple": "教覚寺",
+   "title": "12月・1月の予定",
+   "url": "https://kyogakuji.jp/news/",
+   "desc": "二十歳のつどい・総代会・御正忌報恩講・入門式・門信徒総会・各会新年会など1月の行事案内",
+   "event_date": "2027-01-01",
+   "event_until": "2027-01-22",
+   "tid": "253"
+  },
+  {
+   "行": 277,
+   "cat": "event",
+   "post_date": "2026-12-02",
+   "pref": "愛知県",
+   "city": "丹羽郡大口町",
+   "temple": "教善寺",
+   "title": "「年間追悼会」のご案内",
+   "url": "http://kyouzenji.jp/news/",
+   "desc": "先祖を悼む合同の追悼法要。正信念仏偈のお勤めと法話が行われる",
+   "event_date": "2026-12-15",
+   "tid": "277"
+  },
+  {
+   "行": 427,
+   "cat": "event",
+   "post_date": "2026-12-02",
+   "pref": "大阪府",
+   "city": "高槻市",
+   "temple": "万徳寺",
+   "title": "12月12日（土）おもちつきします！！",
+   "url": "https://mantokuji.net/news",
+   "desc": "恒例のもちつきイベント。お勤めと住職の話の後、みんなで行うお寺の冬の集い",
+   "event_date": "2026-12-12",
+   "tid": "427"
+  },
+  {
+   "行": 36,
+   "cat": "houwa",
+   "post_date": "2026-12-02",
+   "pref": "鹿児島県",
+   "city": "肝属郡肝付町",
+   "temple": "西方寺",
+   "title": "仏教に救われていく",
+   "url": "https://k-saihouji.or.jp/news/",
+   "desc": "仏教に救われるとはどういうことかを問い直す法話",
+   "tid": "36"
+  },
+  {
+   "行": 320,
+   "cat": "houkoku",
+   "post_date": "2026-12-02",
+   "pref": "三重県",
+   "city": "三重郡川越町",
+   "temple": "光林寺",
+   "title": "令和8年11月30日、12月1日に報恩講を勤修いたしました",
+   "url": "https://mie-kourinji.com/",
+   "desc": "",
+   "tid": "320"
+  },
+  {
+   "行": 310,
+   "cat": "houkoku",
+   "post_date": "2026-12-02",
+   "pref": "岐阜県",
+   "city": "安八郡神戸町",
+   "temple": "性顕寺",
+   "title": "師走が始まりました",
+   "url": "https://xn--detz0h097d.jp/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+   "desc": "報恩講前の年行事集会が暖かい師走初日に行われた様子",
+   "tid": "310"
+  },
   {
    "行": 362,
    "cat": "event",
@@ -154,6 +382,18 @@
    "tid": "56"
   },
   {
+   "行": 476,
+   "cat": "jihou",
+   "post_date": "2026-12-01",
+   "pref": "大阪府",
+   "city": "堺市東区",
+   "temple": "因念寺",
+   "title": "《寺報更新》令和8年12月号",
+   "url": "https://innenji.jp/free/pp1537371213",
+   "desc": "",
+   "tid": "476"
+  },
+  {
    "行": 423,
    "cat": "houkoku",
    "post_date": "2026-12-01",
@@ -212,6 +452,18 @@
    "url": "https://www.kakujoji.com/複製-home",
    "desc": "",
    "tid": "359"
+  },
+  {
+   "行": 335,
+   "cat": "jihou",
+   "post_date": "2026-12-01",
+   "pref": "滋賀県",
+   "city": "大津市",
+   "temple": "永順寺",
+   "title": "寺報『はらから』第85号26.12.1",
+   "url": "https://konanzan-eijunji.com/news",
+   "desc": "",
+   "tid": "335"
   },
   {
    "行": 17,
@@ -724,6 +976,18 @@
    "tid": "143"
   },
   {
+   "行": 973,
+   "cat": "houwa",
+   "post_date": "2026-11-27",
+   "pref": "大分県",
+   "city": "大分市",
+   "temple": "円光寺",
+   "title": "お浄土があってよかったね",
+   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
+   "desc": "不条理な現実もお念仏とお浄土の教えで受け入れて生きられるという法話",
+   "tid": "973"
+  },
+  {
    "行": 873,
    "cat": "houwa",
    "post_date": "2026-11-27",
@@ -857,18 +1121,6 @@
    "tid": "253"
   },
   {
-   "行": 216,
-   "cat": "houwa",
-   "post_date": "2026-11-26",
-   "pref": "埼玉県",
-   "city": "東松山市",
-   "temple": "西照寺",
-   "title": "本物性の保証③",
-   "url": "http://www.saisyoji.jp/%E8%A5%BF%E7%85%A7%E5%AF%BA%e3%80%80%E6%B3%95%E8%A9%B1%E4%BC%9A/",
-   "desc": "",
-   "tid": "216"
-  },
-  {
    "行": 185,
    "cat": "houkoku",
    "post_date": "2026-11-26",
@@ -917,6 +1169,18 @@
    "desc": "",
    "event_date": "2027-01-01",
    "tid": "821"
+  },
+  {
+   "行": 973,
+   "cat": "houwa",
+   "post_date": "2026-11-25",
+   "pref": "大分県",
+   "city": "大分市",
+   "temple": "円光寺",
+   "title": "ただほれぼれと浄土の荘厳です",
+   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
+   "desc": "報恩講で門信徒が手作りした落雁や飾りが阿弥陀さまの浄土の荘厳として輝くという法話",
+   "tid": "973"
   },
   {
    "行": 876,
@@ -2003,42 +2267,6 @@
    "url": "https://myouenji.info/",
    "desc": "本願寺ゆかりの歌人の一首を手がかりに、如来の大悲に出会ってもなお足取りの定まらない凡夫の身を見つめる法話。",
    "tid": "191"
-  },
-  {
-   "行": 749,
-   "cat": "houkoku",
-   "post_date": "2026-11-03",
-   "pref": "広島県",
-   "city": "広島市安佐北区",
-   "temple": "順教寺",
-   "title": "絵本と法話で見つめる、いのちとご縁――報恩講法座を開催しました",
-   "url": "https://jyunkyouji.com/",
-   "desc": "11月1日に勤めた報恩講法座の報告。絵本と法話を通していのちとご縁を見つめる会に、30人近くが参った。",
-   "tid": "749"
-  },
-  {
-   "行": 332,
-   "cat": "houkoku",
-   "post_date": "2026-11-03",
-   "pref": "三重県",
-   "city": "津市芸濃町",
-   "temple": "西方寺",
-   "title": "ご縁に出遇う ― 思いがけない出遇いをよろこぶ ―",
-   "url": "https://saihouji.jp/news/",
-   "desc": "",
-   "tid": "332"
-  },
-  {
-   "行": 1060,
-   "cat": "houkoku",
-   "post_date": "2026-11-03",
-   "pref": "富山県",
-   "city": "高岡市",
-   "temple": "廣濟寺",
-   "title": "子ども報恩講",
-   "url": "https://kosaiji.net/",
-   "desc": "2026年11月3日に開催した子ども報恩講に40名近くが参加した報告",
-   "tid": "1060"
   },
   {
    "行": 405,
