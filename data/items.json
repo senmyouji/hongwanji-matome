@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:00:36",
+ "updated": "2026-12-08T04:00:35",
  "items": [
   {
    "行": 873,
@@ -198,18 +198,6 @@
    "url": "https://joufukuji.jimdofree.com/ブログ/",
    "desc": "阿弥陀仏の光が一切を照らし、邪見を離れさせる働きを説く和讃の一節",
    "tid": "1067"
-  },
-  {
-   "行": 1015,
-   "cat": "houkoku",
-   "post_date": "2026-12-05",
-   "pref": "鹿児島県",
-   "city": "薩摩川内市",
-   "temple": "潮見寺",
-   "title": "報恩講法要",
-   "url": "https://www.choukenji.com/法話",
-   "desc": "",
-   "tid": "1015"
   },
   {
    "行": 1009,
@@ -1367,6 +1355,18 @@
    "tid": "973"
   },
   {
+   "行": 873,
+   "cat": "houkoku",
+   "post_date": "2026-11-29",
+   "pref": "福岡県",
+   "city": "宗像市",
+   "temple": "西教寺",
+   "title": "報恩講法要",
+   "url": "https://munakata-saikyouji.jp/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%b3%95%e8%a9%b1/",
+   "desc": "",
+   "tid": "873"
+  },
+  {
    "行": 749,
    "cat": "houkoku",
    "post_date": "2026-11-29",
@@ -2014,18 +2014,6 @@
    "url": "https://jokoji.info/",
    "desc": "本願寺派勧学の言葉に感銘を受けて掲示板に使わせてもらったことを紹介する法話",
    "tid": "829"
-  },
-  {
-   "行": 59,
-   "cat": "houwa",
-   "post_date": "2026-11-23",
-   "pref": "北海道",
-   "city": "中川郡豊頃町",
-   "temple": "大正寺",
-   "title": "ブッド・バイ",
-   "url": "https://taishouji.com/category/houwa/",
-   "desc": "われらのブッダである阿弥陀仏について語る法話",
-   "tid": "59"
   },
   {
    "行": 36,
@@ -2792,42 +2780,6 @@
    "url": "https://howsenji.com/",
    "desc": "浄土真宗のお仏壇の正しい荘厳についての解説",
    "tid": "1208"
-  },
-  {
-   "行": 349,
-   "cat": "houkoku",
-   "post_date": "2026-11-07",
-   "pref": "滋賀県",
-   "city": "甲賀市",
-   "temple": "嚴浄寺",
-   "title": "圓徳寺（栗東市）の報恩講法要に出講",
-   "url": "https://www.gonjohji.com/",
-   "desc": "栗東市の圓徳寺にて報恩講法要への出講報告。法話の内容と参拝者との交流について記載。",
-   "tid": "349"
-  },
-  {
-   "行": 162,
-   "cat": "houkoku",
-   "post_date": "2026-11-07",
-   "pref": "神奈川県",
-   "city": "横須賀市",
-   "temple": "乘誓寺",
-   "title": "東本願寺・渉成園ライトアップイベント",
-   "url": "https://www.jyouseiji.com/jihou",
-   "desc": "京都の東本願寺・渉成園でのライトアップイベントに参加した報告",
-   "tid": "162"
-  },
-  {
-   "行": 1070,
-   "cat": "houwa",
-   "post_date": "2026-11-07",
-   "pref": "山口県",
-   "city": "岩国市",
-   "temple": "専徳寺",
-   "title": "咲き誇る私",
-   "url": "https://sentokuji.net/news/archive/?cat=115",
-   "desc": "朝の連続テレビ小説とその主題歌を話の入り口にした法話。",
-   "tid": "1070"
   },
   {
    "行": 412,
