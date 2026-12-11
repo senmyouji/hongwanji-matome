@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:00:32",
+ "updated": "2026-12-12T04:00:33",
  "items": [
   {
    "行": 873,
@@ -89,19 +89,6 @@
    "event_date": "2026-12-12",
    "event_until": "2026-12-26",
    "tid": "1062"
-  },
-  {
-   "行": 593,
-   "cat": "event",
-   "post_date": "2026-12-05",
-   "pref": "兵庫県",
-   "city": "姫路市",
-   "temple": "善養寺",
-   "title": "第3回仏教講演会",
-   "url": "https://zenyouji-himeji.jp/",
-   "desc": "",
-   "event_date": "2026-12-11",
-   "tid": "593"
   },
   {
    "行": 973,
@@ -462,19 +449,6 @@
    "tid": "342"
   },
   {
-   "行": 29,
-   "cat": "event",
-   "post_date": "2026-12-03",
-   "pref": "北海道",
-   "city": "江別市",
-   "temple": "真願寺",
-   "title": "しんがんじゆかり食堂 12月11日開催ご案内",
-   "url": "https://singanji.com/archives/1687.html",
-   "desc": "",
-   "event_date": "2026-12-11",
-   "tid": "29"
-  },
-  {
    "行": 973,
    "cat": "houwa",
    "post_date": "2026-12-03",
@@ -735,19 +709,6 @@
    "desc": "",
    "event_date": "2026-12-12",
    "tid": "452"
-  },
-  {
-   "行": 749,
-   "cat": "event",
-   "post_date": "2026-12-01",
-   "pref": "広島県",
-   "city": "広島市安佐北区",
-   "temple": "順教寺",
-   "title": "お寺Yogaとお茶の時間",
-   "url": "https://jyunkyouji.com/news1/",
-   "desc": "",
-   "event_date": "2026-12-11",
-   "tid": "749"
   },
   {
    "行": 386,
@@ -1057,19 +1018,6 @@
    "tid": "1034"
   },
   {
-   "行": 733,
-   "cat": "event",
-   "post_date": "2026-11-30",
-   "pref": "広島県",
-   "city": "江田島市",
-   "temple": "光源寺",
-   "title": "コーラス「まゆーら」",
-   "url": "https://www.kougenji.org/",
-   "desc": "",
-   "event_date": "2026-12-11",
-   "tid": "733"
-  },
-  {
    "行": 806,
    "cat": "event",
    "post_date": "2026-11-30",
@@ -1339,18 +1287,6 @@
    "url": "https://k-saihouji.or.jp/news/",
    "desc": "大切な方を先に見送った後の悲しみに寄り添い、念仏のはたらきを説く法話",
    "tid": "36"
-  },
-  {
-   "行": 253,
-   "cat": "houkoku",
-   "post_date": "2026-11-29",
-   "pref": "静岡県",
-   "city": "静岡市葵区",
-   "temple": "教覚寺",
-   "title": "ダーナショップスペシャル開催",
-   "url": "https://kyogakuji.jp/",
-   "desc": "",
-   "tid": "253"
   },
   {
    "行": 1197,
@@ -2354,78 +2290,6 @@
    "event_date": "2026-12-01",
    "event_until": "2026-12-31",
    "tid": "551"
-  },
-  {
-   "行": 982,
-   "cat": "houkoku",
-   "post_date": "2026-11-11",
-   "pref": "大分県",
-   "city": "玖珠郡玖珠町",
-   "temple": "光徳寺",
-   "title": "セルフケアについてのお話をさせていただきました",
-   "url": "https://ko-tokuji.com/",
-   "desc": "地元の自動車販売店の社員研修で、セルフケアについて寺を会場に語った",
-   "tid": "982"
-  },
-  {
-   "行": 610,
-   "cat": "houkoku",
-   "post_date": "2026-11-11",
-   "pref": "兵庫県",
-   "city": "高砂市",
-   "temple": "西蓮寺",
-   "title": "鐘楼棟上げが行われました",
-   "url": "http://sairenji.jpn.org/category/%e8%a5%bf%e8%93%ae%e5%af%ba%e3%81%a0%e3%82%88%e3%82%8a/",
-   "desc": "地盤改良と基礎工事を経て11月6日に鐘楼の棟上げを実施し、年内完成の見込み",
-   "tid": "610"
-  },
-  {
-   "行": 403,
-   "cat": "houkoku",
-   "post_date": "2026-11-11",
-   "pref": "大阪府",
-   "city": "豊中市",
-   "temple": "光國寺",
-   "title": "報恩講法要をお勤めしました",
-   "url": "https://kokokuji.jp/category/%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc%e3%81%ae%e6%a8%99%e8%aa%9e%e3%83%bb%e6%b3%95%e8%a9%b1/",
-   "desc": "11月3・4日に開催した報恩講法要の報告",
-   "tid": "403"
-  },
-  {
-   "行": 401,
-   "cat": "houkoku",
-   "post_date": "2026-11-11",
-   "pref": "大阪府",
-   "city": "豊中市",
-   "temple": "西法寺",
-   "title": "ベンガクラボ",
-   "url": "https://saihou-ji.or.jp/",
-   "desc": "寺主催の子ども向け学習支援活動「ベンガクラボ」の当日実施の報告",
-   "tid": "401"
-  },
-  {
-   "行": 271,
-   "cat": "houwa",
-   "post_date": "2026-11-11",
-   "pref": "愛知県",
-   "city": "名古屋市中川区",
-   "temple": "善光寺",
-   "title": "副住職コラム⑧~人間死んだらどうなるのか？",
-   "url": "https://zenkoji-nagoya.com/",
-   "desc": "人間が死後どうなるのかという問いを入口に、お浄土の教えを語るコラム",
-   "tid": "271"
-  },
-  {
-   "行": 252,
-   "cat": "houkoku",
-   "post_date": "2026-11-11",
-   "pref": "静岡県",
-   "city": "富士市",
-   "temple": "常願寺",
-   "title": "報恩講をお勤めいたしました",
-   "url": "https://www.jouganji-fujishi.com/blog",
-   "desc": "10月24・25日に報恩講を勤め、ご講師を迎えてお聴聞のご縁に恵まれた報告",
-   "tid": "252"
   },
   {
    "行": 114,
