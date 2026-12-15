@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:00:34",
+ "updated": "2026-12-16T04:00:36",
  "items": [
   {
    "行": 1137,
@@ -53,18 +53,6 @@
    "event_date": "2026-12-31",
    "event_until": "2027-01-01",
    "tid": "185"
-  },
-  {
-   "行": 773,
-   "cat": "houwa",
-   "post_date": "2026-12-13",
-   "pref": "山口県",
-   "city": "下関市",
-   "temple": "暁雲寺",
-   "title": "手作りのカレンダーをいただきました",
-   "url": "https://www.kyounji.com/お知らせ",
-   "desc": "手作りカレンダーが届き、表紙の竹燈明に阿弥陀さまのご縁を感じる法話",
-   "tid": "773"
   },
   {
    "行": 216,
@@ -151,18 +139,6 @@
    "url": "https://konanzan-eijunji.com/news",
    "desc": "",
    "tid": "335"
-  },
-  {
-   "行": 200,
-   "cat": "houwa",
-   "post_date": "2026-12-12",
-   "pref": "栃木県",
-   "city": "那須郡那珂川町",
-   "temple": "慈願寺",
-   "title": "「教学の進展」の課題 ①",
-   "url": "http://jiganji.exblog.jp/i3/",
-   "desc": "",
-   "tid": "200"
   },
   {
    "行": 401,
@@ -349,19 +325,6 @@
    "desc": "",
    "event_date": "2026-12-20",
    "tid": "208"
-  },
-  {
-   "行": 327,
-   "cat": "event",
-   "post_date": "2026-12-10",
-   "pref": "三重県",
-   "city": "桑名市",
-   "temple": "浄光寺",
-   "title": "12月 こども食堂の ご案内",
-   "url": "https://www.jokoji-kuwana.com/blog",
-   "desc": "",
-   "event_date": "2026-12-15",
-   "tid": "327"
   },
   {
    "行": 973,
@@ -556,19 +519,6 @@
    "desc": "",
    "event_date": "2026-12-16",
    "tid": "534"
-  },
-  {
-   "行": 845,
-   "cat": "event",
-   "post_date": "2026-12-05",
-   "pref": "福岡県",
-   "city": "北九州市八幡東区",
-   "temple": "永明寺",
-   "title": "ピエロック一座公演ツアー",
-   "url": "https://eimyouji.jp/",
-   "desc": "",
-   "event_date": "2026-12-15",
-   "tid": "845"
   },
   {
    "行": 1062,
@@ -989,19 +939,6 @@
    "event_date": "2027-01-01",
    "event_until": "2027-01-22",
    "tid": "253"
-  },
-  {
-   "行": 277,
-   "cat": "event",
-   "post_date": "2026-12-02",
-   "pref": "愛知県",
-   "city": "丹羽郡大口町",
-   "temple": "教善寺",
-   "title": "「年間追悼会」のご案内",
-   "url": "http://kyouzenji.jp/news/",
-   "desc": "先祖を悼む合同の追悼法要。正信念仏偈のお勤めと法話が行われる",
-   "event_date": "2026-12-15",
-   "tid": "277"
   },
   {
    "行": 973,
@@ -2162,18 +2099,6 @@
    "tid": "829"
   },
   {
-   "行": 973,
-   "cat": "houwa",
-   "post_date": "2026-11-23",
-   "pref": "大分県",
-   "city": "大分市",
-   "temple": "円光寺",
-   "title": "「また会いましたね！」",
-   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
-   "desc": "温泉で旧知のお念仏の方と偶然再会し、お浄土での再会を確かに思う",
-   "tid": "973"
-  },
-  {
    "行": 882,
    "cat": "houkoku",
    "post_date": "2026-11-23",
@@ -2426,18 +2351,6 @@
    "url": "https://www.saikouji-wakkanai.jp/weblog/",
    "desc": "第8回を迎えた西光寺ヨガが満席で開催され、初参加3名を含む参加者が住職とともにヨガを楽しんだ",
    "tid": "60"
-  },
-  {
-   "行": 1112,
-   "cat": "houwa",
-   "post_date": "2026-11-15",
-   "pref": "福島県",
-   "city": "会津若松市",
-   "temple": "本光寺",
-   "title": "「南無阿弥陀仏」のお念仏は阿弥陀さまからの「われにまかせよ、必ず救う」",
-   "url": "https://yuiaries.wixsite.com/honkouji/blog",
-   "desc": "お念仏は「われにまかせよ必ず救う」という阿弥陀さまの呼び声だと語る法話",
-   "tid": "1112"
   },
   {
    "行": 1070,
