@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:00:36",
+ "updated": "2026-12-17T04:00:34",
  "items": [
   {
    "行": 1137,
@@ -508,19 +508,6 @@
    "tid": "534"
   },
   {
-   "行": 534,
-   "cat": "event",
-   "post_date": "2026-12-05",
-   "pref": "兵庫県",
-   "city": "神戸市北区",
-   "temple": "正光寺",
-   "title": "歎異抄輪読会 12月16日（水） 忘年会",
-   "url": "https://www.shokoji-kobe.com/",
-   "desc": "",
-   "event_date": "2026-12-16",
-   "tid": "534"
-  },
-  {
    "行": 1062,
    "cat": "event",
    "post_date": "2026-12-05",
@@ -1025,33 +1012,6 @@
    "desc": "",
    "event_date": "2026-12-23",
    "tid": "128"
-  },
-  {
-   "行": 128,
-   "cat": "event",
-   "post_date": "2026-12-01",
-   "pref": "東京都",
-   "city": "調布市",
-   "temple": "覚證寺",
-   "title": "清掃報謝",
-   "url": "https://kakushoji.or.jp/",
-   "desc": "",
-   "event_date": "2026-12-16",
-   "tid": "128"
-  },
-  {
-   "行": 401,
-   "cat": "event",
-   "post_date": "2026-12-01",
-   "pref": "大阪府",
-   "city": "豊中市",
-   "temple": "西法寺",
-   "title": "12月の活動予定",
-   "url": "https://saihou-ji.or.jp/",
-   "desc": "",
-   "event_date": "2026-12-13",
-   "event_until": "2026-12-31",
-   "tid": "401"
   },
   {
    "行": 386,
@@ -1876,18 +1836,6 @@
    "tid": "821"
   },
   {
-   "行": 973,
-   "cat": "houwa",
-   "post_date": "2026-11-25",
-   "pref": "大分県",
-   "city": "大分市",
-   "temple": "円光寺",
-   "title": "ただほれぼれと浄土の荘厳です",
-   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
-   "desc": "報恩講で門信徒が手作りした落雁や飾りが阿弥陀さまの浄土の荘厳として輝くという法話",
-   "tid": "973"
-  },
-  {
    "行": 876,
    "cat": "jihou",
    "post_date": "2026-11-25",
@@ -1960,18 +1908,6 @@
    "desc": "",
    "event_date": "2027-01-02",
    "tid": "821"
-  },
-  {
-   "行": 973,
-   "cat": "houwa",
-   "post_date": "2026-11-24",
-   "pref": "大分県",
-   "city": "大分市",
-   "temple": "円光寺",
-   "title": "古里の象徴",
-   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
-   "desc": "首里城の復元を縁として、お浄土をいのちの古里と聞かせていただく法話",
-   "tid": "973"
   },
   {
    "行": 780,
