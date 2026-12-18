@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-18T04:00:36",
+ "updated": "2026-12-19T04:00:38",
  "items": [
+  {
+   "行": 1192,
+   "cat": "event",
+   "post_date": "2026-12-18",
+   "pref": "兵庫県",
+   "city": "姫路市網干区",
+   "temple": "西信寺",
+   "title": "令和8年 除夜の時間変更のお知らせ",
+   "url": "https://saishinji.site/",
+   "desc": "大晦日の除夜の鐘を例年より早め、午後8時から9時に行うという時間変更の知らせ",
+   "event_date": "2026-12-31",
+   "tid": "1192"
+  },
+  {
+   "行": 973,
+   "cat": "houwa",
+   "post_date": "2026-12-18",
+   "pref": "大分県",
+   "city": "大分市",
+   "temple": "円光寺",
+   "title": "念仏聞法の道場",
+   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
+   "desc": "寺は仏法を聴く道場であり、出向いた先や家庭の仏前も道場になると説く法話",
+   "tid": "973"
+  },
+  {
+   "行": 9,
+   "cat": "jihou",
+   "post_date": "2026-12-18",
+   "pref": "岩手県",
+   "city": "一関市",
+   "temple": "正光寺",
+   "title": "寺報 泥洹（ないおん）291号、292号",
+   "url": "https://sho-ko-ji.com/category/naion/",
+   "desc": "",
+   "tid": "9"
+  },
+  {
+   "行": 885,
+   "cat": "houkoku",
+   "post_date": "2026-12-18",
+   "pref": "福岡県",
+   "city": "筑紫野市",
+   "temple": "真光寺",
+   "title": "報恩講法要",
+   "url": "https://sinkoji.com/gyoujihoukoku.html",
+   "desc": "二日間にわたる報恩講法要の荘厳や御絵伝、聴聞のようすを写真で伝える",
+   "tid": "885"
+  },
+  {
+   "行": 752,
+   "cat": "houkoku",
+   "post_date": "2026-12-18",
+   "pref": "広島県",
+   "city": "東広島市",
+   "temple": "徳正寺",
+   "title": "工事報告書（12月）",
+   "url": "https://tokushoji.org/",
+   "desc": "",
+   "tid": "752"
+  },
+  {
+   "行": 253,
+   "cat": "houkoku",
+   "post_date": "2026-12-18",
+   "pref": "静岡県",
+   "city": "静岡市葵区",
+   "temple": "教覚寺",
+   "title": "住職総参拝",
+   "url": "https://kyogakuji.jp/",
+   "desc": "京都の西本願寺で開かれた住職総参拝に、全国から住職らが集まった報告",
+   "tid": "253"
+  },
+  {
+   "行": 216,
+   "cat": "houwa",
+   "post_date": "2026-12-18",
+   "pref": "埼玉県",
+   "city": "東松山市",
+   "temple": "西照寺",
+   "title": "ギュウギュウ電車",
+   "url": "http://www.saisyoji.jp/%E8%A5%BF%E7%85%A7%E5%AF%BA%e3%80%80%E6%B3%95%E8%A9%B1%E4%BC%9A/",
+   "desc": "",
+   "tid": "216"
+  },
+  {
+   "行": 131,
+   "cat": "houwa",
+   "post_date": "2026-12-18",
+   "pref": "東京都",
+   "city": "小平市",
+   "temple": "照恩寺",
+   "title": "「ぼちぼちです」のあと、言葉が続かなかった|私の知らない私の話",
+   "url": "https://www.shouonji.jp/blog/",
+   "desc": "",
+   "tid": "131"
+  },
+  {
+   "行": 1218,
+   "cat": "houkoku",
+   "post_date": "2026-12-18",
+   "pref": "広島県",
+   "city": "広島市安佐北区",
+   "temple": "超円寺",
+   "title": "年中組☆郵便やさんごっこ・楽器あそび",
+   "url": "https://www.kabefutaba.com/",
+   "desc": "",
+   "tid": "1218"
+  },
+  {
+   "行": 1208,
+   "cat": "houwa",
+   "post_date": "2026-12-18",
+   "pref": "広島県",
+   "city": "三次市",
+   "temple": "明照山法泉寺",
+   "title": "お歳暮、何にしよう お礼にする信心まで恵まれている私",
+   "url": "https://howsenji.com/",
+   "desc": "",
+   "tid": "1208"
+  },
   {
    "行": 773,
    "cat": "event",
@@ -53,6 +174,18 @@
    "desc": "",
    "event_date": "2026-12-31",
    "tid": "251"
+  },
+  {
+   "行": 973,
+   "cat": "houwa",
+   "post_date": "2026-12-17",
+   "pref": "大分県",
+   "city": "大分市",
+   "temple": "円光寺",
+   "title": "真実変わらない仏法",
+   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
+   "desc": "信念や覚悟も移ろう人の思いであり、変わらぬ真実は仏法のみだと説く法話",
+   "tid": "973"
   },
   {
    "行": 628,
@@ -115,16 +248,16 @@
    "tid": "164"
   },
   {
-   "行": 140,
+   "行": 164,
    "cat": "houkoku",
    "post_date": "2026-12-17",
    "pref": "神奈川県",
-   "city": "川崎市幸区",
-   "temple": "正樂寺",
-   "title": "＜川崎・竹の塚＞報恩講法要勤修のご報告",
-   "url": "https://www.shorakuji.com/about/event",
-   "desc": "川崎と竹の塚の2か所で相次いで報恩講法要をお勤めした",
-   "tid": "140"
+   "city": "横浜市戸塚区",
+   "temple": "善了寺",
+   "title": "令和8年12月定例法話会",
+   "url": "https://zenryouji.jp/",
+   "desc": "",
+   "tid": "164"
   },
   {
    "行": 1067,
@@ -150,6 +283,19 @@
    "desc": "毎月第1水曜日の午前10時から行う写経の会、2027年1月の開催案内",
    "event_date": "2027-01-06",
    "tid": "450"
+  },
+  {
+   "行": 835,
+   "cat": "event",
+   "post_date": "2026-12-16",
+   "pref": "福岡県",
+   "city": "北九州市小倉北区",
+   "temple": "淨念寺",
+   "title": "除夜の鐘",
+   "url": "https://sites.google.com/view/jyohnenji/",
+   "desc": "大晦日の夜11時45分から屋上の鐘楼で鐘をつく。靴を持って三階へ上がる",
+   "event_date": "2026-12-31",
+   "tid": "835"
   },
   {
    "行": 363,
@@ -188,6 +334,18 @@
    "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
    "desc": "阿弥陀仏は「摂め取って捨てない」仏として念仏を申す身を救うと語る法話",
    "tid": "973"
+  },
+  {
+   "行": 903,
+   "cat": "houkoku",
+   "post_date": "2026-12-16",
+   "pref": "福岡県",
+   "city": "宮若市",
+   "temple": "真光寺",
+   "title": "報恩講をお勤めしました",
+   "url": "https://shinkoji-enichizan.com/info",
+   "desc": "",
+   "tid": "903"
   },
   {
    "行": 873,
@@ -272,6 +430,30 @@
    "url": "http://jiganji.exblog.jp/i3/",
    "desc": "",
    "tid": "200"
+  },
+  {
+   "行": 1244,
+   "cat": "houkoku",
+   "post_date": "2026-12-16",
+   "pref": "福岡県",
+   "city": "みやま市",
+   "temple": "光徳寺",
+   "title": "ご消息披露を行いました",
+   "url": "https://takeikoutokuji.com/",
+   "desc": "",
+   "tid": "1244"
+  },
+  {
+   "行": 1067,
+   "cat": "houwa",
+   "post_date": "2026-12-16",
+   "pref": "富山県",
+   "city": "氷見市",
+   "temple": "乗福寺",
+   "title": "慈光 はるかに かぶらしめ",
+   "url": "https://joufukuji.jimdofree.com/ブログ/",
+   "desc": "浄土和讃の一首をとりあげ、阿弥陀仏の光が届く先で喜びが生まれると味わう",
+   "tid": "1067"
   },
   {
    "行": 581,
@@ -743,6 +925,18 @@
    "tid": "1151"
   },
   {
+   "行": 973,
+   "cat": "houwa",
+   "post_date": "2026-12-09",
+   "pref": "大分県",
+   "city": "大分市",
+   "temple": "円光寺",
+   "title": "新聞を読まない",
+   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
+   "desc": "ネット社会で新聞など紙媒体から離れていく現代の暮らしぶりを見つめる法話",
+   "tid": "973"
+  },
+  {
    "行": 253,
    "cat": "houkoku",
    "post_date": "2026-12-09",
@@ -753,6 +947,18 @@
    "url": "https://kyogakuji.jp/",
    "desc": "土曜日のお朝事会とお寺でYogaのダーナイベントの報告",
    "tid": "253"
+  },
+  {
+   "行": 973,
+   "cat": "houwa",
+   "post_date": "2026-12-08",
+   "pref": "大分県",
+   "city": "大分市",
+   "temple": "円光寺",
+   "title": "主客逆転",
+   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
+   "desc": "困りごとを長老に尋ねた昔と、AIに気軽に相談する今を比べて考える法話",
+   "tid": "973"
   },
   {
    "行": 868,
@@ -789,19 +995,6 @@
    "url": "https://munakata-saikyouji.jp/",
    "desc": "",
    "tid": "873"
-  },
-  {
-   "行": 534,
-   "cat": "event",
-   "post_date": "2026-12-05",
-   "pref": "兵庫県",
-   "city": "神戸市北区",
-   "temple": "正光寺",
-   "title": "お寺ヨガ（椅子ヨガ）",
-   "url": "https://www.shokoji-kobe.com/",
-   "desc": "",
-   "event_date": "2026-12-18",
-   "tid": "534"
   },
   {
    "行": 1062,
@@ -2536,42 +2729,6 @@
    "tid": "184"
   },
   {
-   "行": 829,
-   "cat": "houkoku",
-   "post_date": "2026-11-18",
-   "pref": "愛媛県",
-   "city": "今治市",
-   "temple": "常高寺",
-   "title": "報恩講前の清掃準備",
-   "url": "https://jokoji.info/top/gyojievent/",
-   "desc": "報恩講法座を翌日に控え、草取りや婦人会常例を含む清掃準備が行われた",
-   "tid": "829"
-  },
-  {
-   "行": 621,
-   "cat": "houkoku",
-   "post_date": "2026-11-18",
-   "pref": "鳥取県",
-   "city": "東伯郡湯梨浜町",
-   "temple": "勝福寺",
-   "title": "勝福寺仏教婦人会親睦のつどい",
-   "url": "https://shofukuji.org/event/",
-   "desc": "3年ぶりにオカリナ奏者のリサイタルが行われた仏教婦人会の親睦の集い",
-   "tid": "621"
-  },
-  {
-   "行": 165,
-   "cat": "houkoku",
-   "post_date": "2026-11-18",
-   "pref": "神奈川県",
-   "city": "南足柄市",
-   "temple": "善福寺",
-   "title": "報恩講が修行されました",
-   "url": "https://www.zempukuji.or.jp/",
-   "desc": "",
-   "tid": "165"
-  },
-  {
    "行": 1070,
    "cat": "jihou",
    "post_date": "2026-11-14",
@@ -2634,19 +2791,6 @@
    "url": "https://joshinji.suki-ari.net/",
    "desc": "1月22日開催の恒例新年の集い。食事や出し物などで楽しむ内容で、今回が最後の開催。",
    "event_date": "2027-01-22",
-   "tid": "660"
-  },
-  {
-   "行": 660,
-   "cat": "event",
-   "post_date": "2026-11-08",
-   "pref": "岡山県",
-   "city": "笠岡市",
-   "temple": "浄心寺",
-   "title": "やさしい仏教講座(第40回)",
-   "url": "https://joshinji.suki-ari.net/",
-   "desc": "初心者向け仏教講座の第40回。仏教の基礎から丁寧に解説するシリーズ講座。",
-   "event_date": "2026-12-18",
    "tid": "660"
   },
   {
