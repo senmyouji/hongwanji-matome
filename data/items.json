@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-22T04:00:41",
+ "updated": "2026-12-23T04:00:42",
  "items": [
+  {
+   "行": 350,
+   "cat": "event",
+   "post_date": "2026-12-22",
+   "pref": "滋賀県",
+   "city": "東近江市",
+   "temple": "發願寺",
+   "title": "勘定講",
+   "url": "https://hotsugwanji.com/calendar/g",
+   "desc": "",
+   "event_date": "2027-02-21",
+   "tid": "350"
+  },
+  {
+   "行": 37,
+   "cat": "event",
+   "post_date": "2026-12-22",
+   "pref": "北海道",
+   "city": "上川郡鷹栖町",
+   "temple": "専証寺",
+   "title": "年頭参拝、新年会",
+   "url": "https://takasu-senshi-zi.com/専証寺の行事/",
+   "desc": "年始のお勤めに続き新年会を開く。新年会へ出る人は前もって連絡が必要",
+   "event_date": "2027-01-04",
+   "tid": "37"
+  },
+  {
+   "行": 780,
+   "cat": "houwa",
+   "post_date": "2026-12-22",
+   "pref": "山口県",
+   "city": "宇部市",
+   "temple": "寳林寺",
+   "title": "ご門主様の苦言",
+   "url": "https://hourinji.jimdoweb.com/住職ひとくち法話/",
+   "desc": "若い世代への批判は寺から若者を遠ざけるという、ご門主の苦言を取り上げた短い法話",
+   "tid": "780"
+  },
+  {
+   "行": 480,
+   "cat": "houwa",
+   "post_date": "2026-12-22",
+   "pref": "京都府",
+   "city": "京都市下京区",
+   "temple": "光隆寺",
+   "title": "生きているうち はたらけるうち 日のくれぬうち",
+   "url": "https://sinsyu-kouryuji.com/",
+   "desc": "",
+   "tid": "480"
+  },
+  {
+   "行": 423,
+   "cat": "houkoku",
+   "post_date": "2026-12-22",
+   "pref": "大阪府",
+   "city": "高槻市",
+   "temple": "光専寺",
+   "title": "キッズサンガのお餅つきを行いました！",
+   "url": "https://kousenji-takatsuki.com/",
+   "desc": "",
+   "tid": "423"
+  },
+  {
+   "行": 1067,
+   "cat": "houwa",
+   "post_date": "2026-12-22",
+   "pref": "富山県",
+   "city": "氷見市",
+   "temple": "乗福寺",
+   "title": "阿弥陀仏 疑い心を 信心（まこと）に易（かへ）て",
+   "url": "https://joufukuji.jimdofree.com/ブログ/",
+   "desc": "不断光仏の名の由来と、その光を聞く信心が絶えず往生につながることを和讃から味わう",
+   "tid": "1067"
+  },
+  {
+   "行": 1056,
+   "cat": "houkoku",
+   "post_date": "2026-12-22",
+   "pref": "富山県",
+   "city": "小矢部市",
+   "temple": "光顔寺",
+   "title": "2027年（令和9年）ほのぼのカレンダー発送完了のお知らせ",
+   "url": "https://kougwanji.net/",
+   "desc": "来年のカレンダーを門徒や納骨堂契約者、オンライン聴聞者へ郵送し終えた報告",
+   "tid": "1056"
+  },
   {
    "行": 4,
    "cat": "event",
@@ -106,6 +192,18 @@
   },
   {
    "行": 69,
+   "cat": "jihou",
+   "post_date": "2026-12-21",
+   "pref": "東京都",
+   "city": "港区",
+   "temple": "當光寺",
+   "title": "當光寺新聞12月号",
+   "url": "https://tokoji.tokyo/pg6235557.html",
+   "desc": "",
+   "tid": "69"
+  },
+  {
+   "行": 69,
    "cat": "houkoku",
    "post_date": "2026-12-21",
    "pref": "東京都",
@@ -127,6 +225,18 @@
    "url": "https://houshinji.or.jp/",
    "desc": "",
    "tid": "657"
+  },
+  {
+   "行": 310,
+   "cat": "houkoku",
+   "post_date": "2026-12-21",
+   "pref": "岐阜県",
+   "city": "安八郡神戸町",
+   "temple": "性顕寺",
+   "title": "御華束作りのこと",
+   "url": "https://xn--detz0h097d.jp/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+   "desc": "報恩講の飾り物である御華束の製作を担ってきた地区が高齢化で今年で退き、来年から寺で作る",
+   "tid": "310"
   },
   {
    "行": 216,
@@ -503,19 +613,6 @@
    "url": "https://zenkoji.or.jp/",
    "desc": "本堂でソロ公演が開かれ、ピアノと歌声が響き、県内外のファンが集った。新そばの出店もあった",
    "tid": "1077"
-  },
-  {
-   "行": 773,
-   "cat": "event",
-   "post_date": "2026-12-17",
-   "pref": "山口県",
-   "city": "下関市",
-   "temple": "暁雲寺",
-   "title": "仏教婦人会現役員さんと次期役員さんで今後の方針の話合いがありました",
-   "url": "https://www.kyounji.com/お知らせ",
-   "desc": "仏教婦人会の現役員と次期役員が来年度の体制について話し合い、次期三役が内定した",
-   "event_date": "2027-03-01",
-   "tid": "773"
   },
   {
    "行": 581,
@@ -896,18 +993,6 @@
    "url": "https://jofukuji.net/blog/%e4%bb%8a%e5%9b%9e%e3%81%ae%e5%a0%b1%e6%81%a9%e8%ac%9b%e6%b3%95%e8%a6%81%e3%81%af%e5%86%85%e5%8b%a4%e3%82%81%e3%81%a8%e3%81%84%e3%81%9f%e3%81%97%e3%81%be%e3%81%99%e3%80%80%ef%bd%9e%e6%b3%95%e8%a9%b1cd/",
    "desc": "年末恒例の本堂天井裏点検を実施し、以前イタチ被害があった排水管周りも確認した",
    "tid": "581"
-  },
-  {
-   "行": 216,
-   "cat": "houwa",
-   "post_date": "2026-12-15",
-   "pref": "埼玉県",
-   "city": "東松山市",
-   "temple": "西照寺",
-   "title": "風邪が蔓延",
-   "url": "http://www.saisyoji.jp/%E8%A5%BF%E7%85%A7%E5%AF%BA%e3%80%80%E6%B3%95%E8%A9%B1%E4%BC%9A/",
-   "desc": "",
-   "tid": "216"
   },
   {
    "行": 131,
@@ -1440,17 +1525,45 @@
    "tid": "1151"
   },
   {
-   "行": 435,
+   "行": 1136,
    "cat": "event",
    "post_date": "2026-12-09",
-   "pref": "大阪府",
-   "city": "枚方市",
-   "temple": "勝円寺",
-   "title": "すす払い（大掃除）",
-   "url": "https://jyoudoshinshu-syouenji.jp/info",
-   "desc": "",
+   "pref": "埼玉県",
+   "city": "春日部市",
+   "temple": "善巧寺",
+   "title": "1月の予定",
+   "url": "http://zengyouji-web.sakura.ne.jp/",
+   "desc": "元日から三が日の朝、本堂で勤行と一口法話などがある",
+   "event_date": "2027-01-01",
+   "event_until": "2027-01-31",
+   "tid": "1136"
+  },
+  {
+   "行": 1136,
+   "cat": "event",
+   "post_date": "2026-12-09",
+   "pref": "埼玉県",
+   "city": "春日部市",
+   "temple": "善巧寺",
+   "title": "12月の予定",
+   "url": "http://zengyouji-web.sakura.ne.jp/",
+   "desc": "月末に除夜会の勤行と一口法話、堂内境内の総点燭があり、大根炊きもある",
+   "event_date": "2026-12-31",
+   "tid": "1136"
+  },
+  {
+   "行": 1130,
+   "cat": "event",
+   "post_date": "2026-12-09",
+   "pref": "東京都",
+   "city": "世田谷区",
+   "temple": "常栄寺",
+   "title": "12月～1月の行事案内",
+   "url": "https://joueiji.net/",
+   "desc": "12月下旬から1月にかけての法話会や子育て支援の集い、新年の法要と新年会などの予定",
    "event_date": "2026-12-22",
-   "tid": "435"
+   "event_until": "2027-01-31",
+   "tid": "1130"
   },
   {
    "行": 973,
@@ -1465,6 +1578,18 @@
    "tid": "973"
   },
   {
+   "行": 873,
+   "cat": "houwa",
+   "post_date": "2026-12-09",
+   "pref": "福岡県",
+   "city": "宗像市",
+   "temple": "西教寺",
+   "title": "浄土に生まれて、あらゆるいのちを救う【浄土真宗の救いのよろこび 第4回】",
+   "url": "https://munakata-saikyouji.jp/category/uncategorized/",
+   "desc": "",
+   "tid": "873"
+  },
+  {
    "行": 386,
    "cat": "houkoku",
    "post_date": "2026-12-09",
@@ -1475,6 +1600,18 @@
    "url": "https://fukusima-enmanji.org/?cat=2",
    "desc": "",
    "tid": "386"
+  },
+  {
+   "行": 1067,
+   "cat": "houwa",
+   "post_date": "2026-12-09",
+   "pref": "富山県",
+   "city": "氷見市",
+   "temple": "乗福寺",
+   "title": "仏光照曜 最第一",
+   "url": "https://joufukuji.jimdofree.com/ブログ/",
+   "desc": "阿弥陀仏の光が最もすぐれ、地獄・餓鬼・畜生の闇を破るはたらきを和讃から味わう",
+   "tid": "1067"
   },
   {
    "行": 829,
@@ -1589,18 +1726,6 @@
    "tid": "1062"
   },
   {
-   "行": 973,
-   "cat": "houwa",
-   "post_date": "2026-12-05",
-   "pref": "大分県",
-   "city": "大分市",
-   "temple": "円光寺",
-   "title": "広告チラシ",
-   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
-   "desc": "新聞の広告チラシを手がかりに、偶然の出会いから仏法に遇うご縁を語る法話",
-   "tid": "973"
-  },
-  {
    "行": 906,
    "cat": "houwa",
    "post_date": "2026-12-05",
@@ -1708,31 +1833,6 @@
    "desc": "",
    "event_date": "2027-06-01",
    "tid": "955"
-  },
-  {
-   "行": 983,
-   "cat": "event",
-   "post_date": "2026-12-04",
-   "pref": "大分県",
-   "city": "玖珠郡玖珠町",
-   "temple": "光林寺",
-   "title": "竹灯篭作り",
-   "url": "https://kohrinji.com/",
-   "desc": "",
-   "event_date": "2026-12-31",
-   "tid": "983"
-  },
-  {
-   "行": 973,
-   "cat": "houkoku",
-   "post_date": "2026-12-04",
-   "pref": "大分県",
-   "city": "大分市",
-   "temple": "円光寺",
-   "title": "境内の木々の剪定です",
-   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
-   "desc": "境内の枝垂れ桜を大剪定し、鐘楼周りの槇の木も低く整えた境内整備の報告",
-   "tid": "973"
   },
   {
    "行": 749,
@@ -2482,18 +2582,6 @@
    "tid": "1230"
   },
   {
-   "行": 1208,
-   "cat": "houwa",
-   "post_date": "2026-11-30",
-   "pref": "広島県",
-   "city": "三次市",
-   "temple": "明照山法泉寺",
-   "title": "お礼が追いつかない 先に身を粉にしてくださった阿弥陀さま",
-   "url": "https://howsenji.com/",
-   "desc": "",
-   "tid": "1208"
-  },
-  {
    "行": 1067,
    "cat": "houwa",
    "post_date": "2026-11-30",
@@ -3071,18 +3159,6 @@
    "url": "https://k-saihouji.or.jp/news/",
    "desc": "朝の光の筋に舞う塵が見えるように、仏教の教えが自分の愚かさを照らし出すことを語る法話",
    "tid": "36"
-  },
-  {
-   "行": 324,
-   "cat": "houkoku",
-   "post_date": "2026-11-22",
-   "pref": "三重県",
-   "city": "員弁郡東員町",
-   "temple": "欣浄寺",
-   "title": "昨日から報恩講がつとまっております",
-   "url": "https://gonjouji.org/",
-   "desc": "報恩講法要の進行中に、ご法話の内容がとても心に響いたという中間報告。",
-   "tid": "324"
   },
   {
    "行": 553,
