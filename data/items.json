@@ -1,6 +1,170 @@
 {
- "updated": "2026-12-24T04:00:44",
+ "updated": "2026-12-25T04:00:42",
  "items": [
+  {
+   "行": 131,
+   "cat": "event",
+   "post_date": "2026-12-24",
+   "pref": "東京都",
+   "city": "小平市",
+   "temple": "照恩寺",
+   "title": "大塚朝子｜ ここにあった光に形があると仮定してみる",
+   "url": "https://www.shouonji.jp/blog/",
+   "desc": "",
+   "event_date": "2027-01-24",
+   "tid": "131"
+  },
+  {
+   "行": 128,
+   "cat": "event",
+   "post_date": "2026-12-24",
+   "pref": "東京都",
+   "city": "調布市",
+   "temple": "覚證寺",
+   "title": "書道部",
+   "url": "https://kakushoji.or.jp/",
+   "desc": "",
+   "event_date": "2027-01-19",
+   "tid": "128"
+  },
+  {
+   "行": 128,
+   "cat": "event",
+   "post_date": "2026-12-24",
+   "pref": "東京都",
+   "city": "調布市",
+   "temple": "覚證寺",
+   "title": "聖典学習会 第151回",
+   "url": "https://kakushoji.or.jp/",
+   "desc": "",
+   "event_date": "2027-01-13",
+   "tid": "128"
+  },
+  {
+   "行": 860,
+   "cat": "event",
+   "post_date": "2026-12-24",
+   "pref": "福岡県",
+   "city": "福岡市中央区",
+   "temple": "正覚寺",
+   "title": "『讃仏偈』を読む！",
+   "url": "https://www.syougakuji.com/schedule",
+   "desc": "",
+   "event_date": "2027-01-12",
+   "tid": "860"
+  },
+  {
+   "行": 128,
+   "cat": "event",
+   "post_date": "2026-12-24",
+   "pref": "東京都",
+   "city": "調布市",
+   "temple": "覚證寺",
+   "title": "コーラス部",
+   "url": "https://kakushoji.or.jp/",
+   "desc": "",
+   "event_date": "2027-01-12",
+   "tid": "128"
+  },
+  {
+   "行": 889,
+   "cat": "event",
+   "post_date": "2026-12-24",
+   "pref": "福岡県",
+   "city": "糸島市",
+   "temple": "妙休寺",
+   "title": "ケーキ作り",
+   "url": "https://myoukyuji.or.jp/",
+   "desc": "",
+   "event_date": "2026-12-26",
+   "tid": "889"
+  },
+  {
+   "行": 171,
+   "cat": "event",
+   "post_date": "2026-12-24",
+   "pref": "千葉県",
+   "city": "松戸市",
+   "temple": "天真寺",
+   "title": "第11回 シネマ法話 in 築地本願寺",
+   "url": "https://tenshin.or.jp/",
+   "desc": "",
+   "event_date": "2026-12-25",
+   "tid": "171"
+  },
+  {
+   "行": 973,
+   "cat": "houwa",
+   "post_date": "2026-12-24",
+   "pref": "大分県",
+   "city": "大分市",
+   "temple": "円光寺",
+   "title": "この身の一大事！",
+   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
+   "desc": "年の瀬に起きた思わぬ出来事から、生と死が一つの命を生きる身の事実と念仏の道を語る",
+   "tid": "973"
+  },
+  {
+   "行": 386,
+   "cat": "houkoku",
+   "post_date": "2026-12-24",
+   "pref": "大阪府",
+   "city": "大阪市福島区",
+   "temple": "円満寺",
+   "title": "ほッとけ米プロジェクト27´12月のご報告",
+   "url": "https://fukusima-enmanji.org/?cat=2",
+   "desc": "",
+   "tid": "386"
+  },
+  {
+   "行": 306,
+   "cat": "houkoku",
+   "post_date": "2026-12-24",
+   "pref": "岐阜県",
+   "city": "安八郡安八町",
+   "temple": "覚成寺(岐阜)",
+   "title": "覚成寺報恩講2026をおつとめしました",
+   "url": "https://www.kakushoji.com/fcblog",
+   "desc": "",
+   "tid": "306"
+  },
+  {
+   "行": 941,
+   "cat": "event",
+   "post_date": "2026-12-23",
+   "pref": "長崎県",
+   "city": "諫早市",
+   "temple": "西林寺",
+   "title": "12月25日（金）2年ぶりに餅つき開催！",
+   "url": "https://sairinji.org/blog/",
+   "desc": "寺で2年ぶりに行う餅つき。雨天でも開かれ、誰でも参加できる",
+   "event_date": "2026-12-25",
+   "tid": "941"
+  },
+  {
+   "行": 973,
+   "cat": "houwa",
+   "post_date": "2026-12-23",
+   "pref": "大分県",
+   "city": "大分市",
+   "temple": "円光寺",
+   "title": "自分事と受け止める",
+   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
+   "desc": "他人事にせず自分事として受け止める姿勢を、生老病死の四苦と念仏の教えに重ねて説く",
+   "tid": "973"
+  },
+  {
+   "行": 873,
+   "cat": "houkoku",
+   "post_date": "2026-12-23",
+   "pref": "福岡県",
+   "city": "宗像市",
+   "temple": "西教寺",
+   "title": "仏教婦人会例会",
+   "url": "https://munakata-saikyouji.jp/",
+   "desc": "",
+   "tid": "873"
+  },
   {
    "行": 829,
    "cat": "houkoku",
@@ -381,6 +545,18 @@
    "url": "https://www.saikouji-wakkanai.jp/weblog/",
    "desc": "小樽別院で2日間あった研修に住職らが集い、2日目の特別法務員研修に参加した報告",
    "tid": "60"
+  },
+  {
+   "行": 449,
+   "cat": "houkoku",
+   "post_date": "2026-12-20",
+   "pref": "大阪府",
+   "city": "八尾市",
+   "temple": "顕證寺",
+   "title": "MANIA’S「Sparkle Earth Tour In 顕証寺」",
+   "url": "https://xn--det798hl3i.jp/news",
+   "desc": "",
+   "tid": "449"
   },
   {
    "行": 386,
@@ -956,18 +1132,6 @@
    "url": "https://fukusima-enmanji.org/?cat=2",
    "desc": "12月の門信徒の集いをお勤めしたご報告",
    "tid": "386"
-  },
-  {
-   "行": 216,
-   "cat": "houwa",
-   "post_date": "2026-12-16",
-   "pref": "埼玉県",
-   "city": "東松山市",
-   "temple": "西照寺",
-   "title": "神経回路だろうか？",
-   "url": "http://www.saisyoji.jp/%E8%A5%BF%E7%85%A7%E5%AF%BA%e3%80%80%E6%B3%95%E8%A9%B1%E4%BC%9A/",
-   "desc": "",
-   "tid": "216"
   },
   {
    "行": 200,
@@ -2251,6 +2415,18 @@
    "tid": "966"
   },
   {
+   "行": 941,
+   "cat": "houwa",
+   "post_date": "2026-12-01",
+   "pref": "長崎県",
+   "city": "諫早市",
+   "temple": "西林寺",
+   "title": "「元気でいてくれるだけでいい」が、 本当のことだと 親になって知りました",
+   "url": "https://sairinji.org/blog/",
+   "desc": "",
+   "tid": "941"
+  },
+  {
    "行": 851,
    "cat": "houkoku",
    "post_date": "2026-12-01",
@@ -2716,6 +2892,18 @@
    "tid": "973"
   },
   {
+   "行": 873,
+   "cat": "houkoku",
+   "post_date": "2026-11-29",
+   "pref": "福岡県",
+   "city": "宗像市",
+   "temple": "西教寺",
+   "title": "報恩講法要",
+   "url": "https://munakata-saikyouji.jp/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%b3%95%e8%a9%b1/",
+   "desc": "",
+   "tid": "873"
+  },
+  {
    "行": 749,
    "cat": "houkoku",
    "post_date": "2026-11-29",
@@ -3057,78 +3245,6 @@
    "desc": "",
    "event_date": "2027-01-02",
    "tid": "821"
-  },
-  {
-   "行": 780,
-   "cat": "houkoku",
-   "post_date": "2026-11-24",
-   "pref": "山口県",
-   "city": "宇部市",
-   "temple": "寳林寺",
-   "title": "報恩講をお勤めしたよ（11/23)",
-   "url": "https://hourinji.jimdoweb.com/",
-   "desc": "",
-   "tid": "780"
-  },
-  {
-   "行": 454,
-   "cat": "houwa",
-   "post_date": "2026-11-24",
-   "pref": "大阪府",
-   "city": "羽曳野市",
-   "temple": "明教寺",
-   "title": "ご往生おめでとう",
-   "url": "https://www.myokyoji.net/",
-   "desc": "",
-   "tid": "454"
-  },
-  {
-   "行": 36,
-   "cat": "houwa",
-   "post_date": "2026-11-24",
-   "pref": "鹿児島県",
-   "city": "肝属郡肝付町",
-   "temple": "西方寺",
-   "title": "〜乾いた心に染み渡るお念仏と",
-   "url": "https://k-saihouji.or.jp/news/",
-   "desc": "心を耕さずに放置すると土のように乾き固まること、お念仏に立ち止まる時間を重ねることを語る法話",
-   "tid": "36"
-  },
-  {
-   "行": 324,
-   "cat": "houkoku",
-   "post_date": "2026-11-24",
-   "pref": "三重県",
-   "city": "員弁郡東員町",
-   "temple": "欣浄寺",
-   "title": "報恩講にむけて",
-   "url": "https://gonjouji.org/",
-   "desc": "",
-   "tid": "324"
-  },
-  {
-   "行": 131,
-   "cat": "houkoku",
-   "post_date": "2026-11-24",
-   "pref": "東京都",
-   "city": "小平市",
-   "temple": "照恩寺",
-   "title": "私の知らない私の話。05",
-   "url": "https://www.shouonji.jp/blog/",
-   "desc": "",
-   "tid": "131"
-  },
-  {
-   "行": 105,
-   "cat": "houkoku",
-   "post_date": "2026-11-24",
-   "pref": "東京都",
-   "city": "新宿区",
-   "temple": "浄音寺",
-   "title": "淨音寺報恩講を勤修｜親鸞聖人と承元の法難",
-   "url": "https://jouonji.org/",
-   "desc": "",
-   "tid": "105"
   },
   {
    "行": 1164,
