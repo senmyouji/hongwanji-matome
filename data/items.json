@@ -1,19 +1,104 @@
 {
- "updated": "2026-12-26T04:00:41",
+ "updated": "2026-12-27T04:00:39",
  "items": [
   {
-   "行": 143,
+   "行": 915,
    "cat": "event",
-   "post_date": "2026-12-25",
-   "pref": "",
-   "city": "川崎市宮前区",
-   "temple": "浄照寺",
-   "title": "令和9年気楽亭公演",
-   "url": "https://sankakuzan.com/news.html",
-   "desc": "来年の気楽亭は上半期に2回開催が決定。出演者の案内は後日お知らせとのこと",
-   "event_date": "2027-04-11",
-   "event_until": "2027-05-04",
-   "tid": "143"
+   "post_date": "2026-12-26",
+   "pref": "福岡県",
+   "city": "大牟田市",
+   "temple": "明行寺",
+   "title": "年末年始の行事予定 竹灯籠作り・除夜会・元旦会",
+   "url": "https://www.myogyoji1620.com/複製-日曜お朝勤の配信アーカイブ-10分法話-今週の一曲",
+   "desc": "年末年始に竹灯籠を作り、除夜会と元旦会を勤める一連の行事の案内",
+   "event_date": "2026-12-30",
+   "event_until": "2027-01-01",
+   "tid": "915"
+  },
+  {
+   "行": 1173,
+   "cat": "event",
+   "post_date": "2026-12-26",
+   "pref": "大阪府",
+   "city": "東大阪市",
+   "temple": "善福寺",
+   "title": "12月のお勤めの練習会",
+   "url": "https://ameblo.jp/oteraheikou/",
+   "desc": "お勤めを皆で練習し、仏さまの教えに親しむ集まり。初めての人も参加できる",
+   "event_date": "2026-12-27",
+   "tid": "1173"
+  },
+  {
+   "行": 866,
+   "cat": "houkoku",
+   "post_date": "2026-12-26",
+   "pref": "福岡県",
+   "city": "福岡市南区",
+   "temple": "浄福寺",
+   "title": "本堂屋根 11",
+   "url": "https://jyoufukuji.com/",
+   "desc": "建替工事中の本堂で、屋根の軒先に巴瓦を葺く作業が進んだ様子の報告",
+   "tid": "866"
+  },
+  {
+   "行": 69,
+   "cat": "jihou",
+   "post_date": "2026-12-26",
+   "pref": "東京都",
+   "city": "港区",
+   "temple": "當光寺",
+   "title": "當光寺新聞1月号",
+   "url": "https://tokoji.tokyo/pg6235557.html",
+   "desc": "",
+   "tid": "69"
+  },
+  {
+   "行": 555,
+   "cat": "houkoku",
+   "post_date": "2026-12-26",
+   "pref": "兵庫県",
+   "city": "神戸市東灘区",
+   "temple": "西林寺",
+   "title": "西林寺★子ども会 年末大掃除",
+   "url": "https://www.sairinji.net/",
+   "desc": "",
+   "tid": "555"
+  },
+  {
+   "行": 216,
+   "cat": "houwa",
+   "post_date": "2026-12-26",
+   "pref": "埼玉県",
+   "city": "東松山市",
+   "temple": "西照寺",
+   "title": "年末のインフル",
+   "url": "http://www.saisyoji.jp/%E8%A5%BF%E7%85%A7%E5%AF%BA%e3%80%80%E6%B3%95%E8%A9%B1%E4%BC%9A/",
+   "desc": "",
+   "tid": "216"
+  },
+  {
+   "行": 200,
+   "cat": "houkoku",
+   "post_date": "2026-12-26",
+   "pref": "栃木県",
+   "city": "那須郡那珂川町",
+   "temple": "慈願寺",
+   "title": "「重文築地本願寺本堂中庭活用工事」完了式",
+   "url": "http://jiganji.exblog.jp/i3/",
+   "desc": "築地本願寺の本堂まわりの保存修理と中庭の活用工事が終わり、完了式が営まれた",
+   "tid": "200"
+  },
+  {
+   "行": 1067,
+   "cat": "houwa",
+   "post_date": "2026-12-26",
+   "pref": "富山県",
+   "city": "氷見市",
+   "temple": "乗福寺",
+   "title": "「この世に他人はおりません」",
+   "url": "https://joufukuji.jimdofree.com/ブログ/",
+   "desc": "本願寺新報の読者欄の記事をきっかけに、他人と自分という言葉の関係を見つめ直す法話",
+   "tid": "1067"
   },
   {
    "行": 339,
@@ -67,6 +152,18 @@
    "desc": "大晦日の除夜の鐘のご案内。昼の部と夜の部の二回に分けて鐘をつく",
    "event_date": "2026-12-31",
    "tid": "780"
+  },
+  {
+   "行": 973,
+   "cat": "houwa",
+   "post_date": "2026-12-25",
+   "pref": "大分県",
+   "city": "大分市",
+   "temple": "円光寺",
+   "title": "年末宝くじ",
+   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
+   "desc": "宝くじ売り場の行列を話題に、運に左右されない阿弥陀さまの救いを説く法話",
+   "tid": "973"
   },
   {
    "行": 876,
@@ -194,19 +291,6 @@
    "tid": "128"
   },
   {
-   "行": 889,
-   "cat": "event",
-   "post_date": "2026-12-24",
-   "pref": "福岡県",
-   "city": "糸島市",
-   "temple": "妙休寺",
-   "title": "ケーキ作り",
-   "url": "https://myoukyuji.or.jp/",
-   "desc": "",
-   "event_date": "2026-12-26",
-   "tid": "889"
-  },
-  {
    "行": 973,
    "cat": "houwa",
    "post_date": "2026-12-24",
@@ -253,18 +337,6 @@
    "url": "https://kyogakuji.jp/",
    "desc": "壮年会の50周年に向けた実行委員会が最終回を迎え、多くの委員が集まった",
    "tid": "253"
-  },
-  {
-   "行": 1060,
-   "cat": "jihou",
-   "post_date": "2026-12-24",
-   "pref": "富山県",
-   "city": "高岡市",
-   "temple": "廣濟寺",
-   "title": "『広済寺寺報』第88号",
-   "url": "https://kosaiji.net/%e5%ba%83%e6%b8%88%e5%af%ba%e5%af%ba%e5%a0%b1/",
-   "desc": "第88号は年末年始の行事と報恩講の案内を載せ、報恩講の様子も伝える号",
-   "tid": "1060"
   },
   {
    "行": 973,
@@ -867,18 +939,6 @@
    "tid": "249"
   },
   {
-   "行": 216,
-   "cat": "houwa",
-   "post_date": "2026-12-19",
-   "pref": "埼玉県",
-   "city": "東松山市",
-   "temple": "西照寺",
-   "title": "いよいよ",
-   "url": "http://www.saisyoji.jp/%E8%A5%BF%E7%85%A7%E5%AF%BA%e3%80%80%E6%B3%95%E8%A9%B1%E4%BC%9A/",
-   "desc": "築地へ車で出かけて渋滞に遭い、年末の移動の大変さを振り返る",
-   "tid": "216"
-  },
-  {
    "行": 1137,
    "cat": "houkoku",
    "post_date": "2026-12-19",
@@ -1086,18 +1146,6 @@
    "url": "https://www.jokoji-kuwana.com/blog",
    "desc": "今年最後のこども食堂には84名が参加し、成道会にちなんだお話を添えた",
    "tid": "327"
-  },
-  {
-   "行": 253,
-   "cat": "houkoku",
-   "post_date": "2026-12-17",
-   "pref": "静岡県",
-   "city": "静岡市葵区",
-   "temple": "教覚寺",
-   "title": "大掃除、女性の会",
-   "url": "https://kyogakuji.jp/",
-   "desc": "少年会・壮年会・女性の会の役員で本堂お勤めの後に境内の大掃除を行った",
-   "tid": "253"
   },
   {
    "行": 200,
@@ -1578,19 +1626,6 @@
    "desc": "",
    "event_date": "2027-01-12",
    "tid": "115"
-  },
-  {
-   "行": 639,
-   "cat": "event",
-   "post_date": "2026-12-12",
-   "pref": "島根県",
-   "city": "邑智郡邑南町",
-   "temple": "高善寺",
-   "title": "小・中学生プログラミング教室",
-   "url": "https://kozen.or.jp/",
-   "desc": "",
-   "event_date": "2026-12-26",
-   "tid": "639"
   },
   {
    "行": 973,
@@ -2085,20 +2120,6 @@
    "tid": "873"
   },
   {
-   "行": 1062,
-   "cat": "event",
-   "post_date": "2026-12-05",
-   "pref": "富山県",
-   "city": "高岡市",
-   "temple": "西養寺",
-   "title": "ふらっと寺ヨガ。12月12日・12月26日",
-   "url": "https://saiyoujitakaoka.com/news",
-   "desc": "12月の寺ヨガ（12日・26日）の開催案内",
-   "event_date": "2026-12-12",
-   "event_until": "2026-12-26",
-   "tid": "1062"
-  },
-  {
    "行": 906,
    "cat": "houwa",
    "post_date": "2026-12-05",
@@ -2171,18 +2192,6 @@
    "tid": "162"
   },
   {
-   "行": 1067,
-   "cat": "houwa",
-   "post_date": "2026-12-05",
-   "pref": "富山県",
-   "city": "氷見市",
-   "temple": "乗福寺",
-   "title": "弥陀佛の 光触かぶる ものはみな",
-   "url": "https://joufukuji.jimdofree.com/ブログ/",
-   "desc": "阿弥陀仏の光が一切を照らし、邪見を離れさせる働きを説く和讃の一節",
-   "tid": "1067"
-  },
-  {
    "行": 1009,
    "cat": "jihou",
    "post_date": "2026-12-05",
@@ -2230,18 +2239,6 @@
    "url": "https://saisyuji.net/%e4%bd%8f%e8%81%b7%e3%83%8e%e3%83%bc%e3%83%88/%e4%bb%8a%e6%9c%88%e3%81%ae%e6%b3%95%e8%aa%9e/%e5%b9%b3%e6%88%9031%e5%b9%b4%e5%b9%b4%e9%a0%ad%e3%81%ae%e6%b3%95%e8%aa%9e/",
    "desc": "年の瀬に境内の銀杏が色づく頃、今年を振り返る12月前半の法語",
    "tid": "628"
-  },
-  {
-   "行": 386,
-   "cat": "houkoku",
-   "post_date": "2026-12-04",
-   "pref": "大阪府",
-   "city": "大阪市福島区",
-   "temple": "円満寺",
-   "title": "第6回夕食会のご報告",
-   "url": "https://fukusima-enmanji.org/?cat=2",
-   "desc": "",
-   "tid": "386"
   },
   {
    "行": 380,
@@ -2355,18 +2352,6 @@
    "url": "https://j-kongouji.jp/blog/index.cgi",
    "desc": "急に冬となりお別れが続く中、仏様にお任せして一日を大事にという念仏の教えを語る",
    "tid": "919"
-  },
-  {
-   "行": 873,
-   "cat": "houkoku",
-   "post_date": "2026-12-03",
-   "pref": "福岡県",
-   "city": "宗像市",
-   "temple": "西教寺",
-   "title": "先日の報恩講のお荘厳とお供えです。",
-   "url": "https://munakata-saikyouji.jp/",
-   "desc": "",
-   "tid": "873"
   },
   {
    "行": 581,
@@ -2526,6 +2511,18 @@
    "url": "https://sairinji.org/blog/",
    "desc": "",
    "tid": "941"
+  },
+  {
+   "行": 915,
+   "cat": "jihou",
+   "post_date": "2026-12-01",
+   "pref": "福岡県",
+   "city": "大牟田市",
+   "temple": "明行寺",
+   "title": "2026年12月号",
+   "url": "https://www.myogyoji1620.com/news/%E5%AF%BA%E5%A0%B1%E3%80%8C%E6%98%8E%E8%A1%8C%E5%AF%BA%E6%96%B0%E8%81%9E%E3%80%8D%E6%9C%80%E6%96%B0%E5%8F%B7-vol.47%E3%80%80%E9%85%8D%E5%B8%83%E4%B8%AD",
+   "desc": "",
+   "tid": "915"
   },
   {
    "行": 851,
@@ -2942,19 +2939,6 @@
    "tid": "1003"
   },
   {
-   "行": 5,
-   "cat": "event",
-   "post_date": "2026-11-29",
-   "pref": "北海道",
-   "city": "札幌市白石区",
-   "temple": "乗善寺",
-   "title": "お寺おかゆカフェぽのぽの",
-   "url": "http://jouzenji.jp/",
-   "desc": "",
-   "event_date": "2026-12-26",
-   "tid": "5"
-  },
-  {
    "行": 882,
    "cat": "event",
    "post_date": "2026-11-29",
@@ -2979,18 +2963,6 @@
    "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
    "desc": "",
    "tid": "973"
-  },
-  {
-   "行": 873,
-   "cat": "houkoku",
-   "post_date": "2026-11-29",
-   "pref": "福岡県",
-   "city": "宗像市",
-   "temple": "西教寺",
-   "title": "報恩講法要",
-   "url": "https://munakata-saikyouji.jp/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%b3%95%e8%a9%b1/",
-   "desc": "",
-   "tid": "873"
   },
   {
    "行": 749,
@@ -3162,78 +3134,6 @@
    "desc": "",
    "event_date": "2026-12-30",
    "tid": "37"
-  },
-  {
-   "行": 58,
-   "cat": "houkoku",
-   "post_date": "2026-11-26",
-   "pref": "北海道",
-   "city": "帯広市",
-   "temple": "光心寺",
-   "title": "令和8年度「秋季永代経法要」を終えて",
-   "url": "https://www.tokachi-koshinji.jp/news",
-   "desc": "",
-   "tid": "58"
-  },
-  {
-   "行": 435,
-   "cat": "houkoku",
-   "post_date": "2026-11-26",
-   "pref": "大阪府",
-   "city": "枚方市",
-   "temple": "勝円寺",
-   "title": "ビエンナーレ 〜宗教とアートの出会い〜 ご来場有り難うございました！",
-   "url": "https://jyoudoshinshu-syouenji.jp/info",
-   "desc": "寺院の境内で三組のアーティストと地元フードコートも楽しめる芸術祭が開かれた報告。",
-   "tid": "435"
-  },
-  {
-   "行": 36,
-   "cat": "houwa",
-   "post_date": "2026-11-26",
-   "pref": "鹿児島県",
-   "city": "肝属郡肝付町",
-   "temple": "西方寺",
-   "title": "亡くなっていかれた方々との関わり",
-   "url": "https://k-saihouji.or.jp/news/",
-   "desc": "亡くなった方との関わりは死で途切れないと問いかけ、お念仏のなかで続く縁を語る法話。",
-   "tid": "36"
-  },
-  {
-   "行": 332,
-   "cat": "houkoku",
-   "post_date": "2026-11-26",
-   "pref": "三重県",
-   "city": "津市",
-   "temple": "西方寺",
-   "title": "お寺で桂三発さんの落語を楽しみました",
-   "url": "https://saihouji.jp/news/",
-   "desc": "",
-   "tid": "332"
-  },
-  {
-   "行": 306,
-   "cat": "houkoku",
-   "post_date": "2026-11-26",
-   "pref": "岐阜県",
-   "city": "安八郡安八町",
-   "temple": "覚成寺(岐阜)",
-   "title": "覚成寺〝にじのとも〟合同追悼法要をおつとめしました",
-   "url": "https://www.kakushoji.com/fcblog",
-   "desc": "にじのともの合同追悼法要を本堂でおつとめした報告。",
-   "tid": "306"
-  },
-  {
-   "行": 185,
-   "cat": "houkoku",
-   "post_date": "2026-11-26",
-   "pref": "茨城県",
-   "city": "那珂市",
-   "temple": "上宮寺",
-   "title": "令和8年報恩講法要が営まれる",
-   "url": "https://jyouguji.org/news.html",
-   "desc": "11月25日と26日に報恩講法要を山口県からご講師を迎えて多くの門信徒とお勤めした報告。",
-   "tid": "185"
   },
   {
    "行": 217,
