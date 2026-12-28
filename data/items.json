@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-28T04:00:49",
+ "updated": "2026-12-29T04:00:40",
  "items": [
+  {
+   "行": 119,
+   "cat": "event",
+   "post_date": "2026-12-28",
+   "pref": "東京都",
+   "city": "練馬区",
+   "temple": "真竜寺",
+   "title": "お寺の新年会",
+   "url": "https://www.nerimaku-shinryuuji.tokyo/",
+   "desc": "",
+   "event_date": "2027-01-17",
+   "tid": "119"
+  },
+  {
+   "行": 476,
+   "cat": "event",
+   "post_date": "2026-12-28",
+   "pref": "大阪府",
+   "city": "堺市東区",
+   "temple": "因念寺",
+   "title": "R8 1月法要行事案内",
+   "url": "https://innenji.jp/info",
+   "desc": "",
+   "event_date": "2027-01-01",
+   "event_until": "2027-01-31",
+   "tid": "476"
+  },
+  {
+   "行": 854,
+   "cat": "houkoku",
+   "post_date": "2026-12-28",
+   "pref": "福岡県",
+   "city": "福岡市中央区",
+   "temple": "光明寺",
+   "title": "報恩講法要（R8）",
+   "url": "https://komyoji-fukuoka.org/category/%e5%b9%b4%e9%96%93%e8%a1%8c%e4%ba%8b/",
+   "desc": "年末の寒さの中、12月19日に勤めた報恩講法要を報告するお知らせ",
+   "tid": "854"
+  },
+  {
+   "行": 77,
+   "cat": "jihou",
+   "post_date": "2026-12-28",
+   "pref": "東京都",
+   "city": "足立区",
+   "temple": "稱讃寺",
+   "title": "寺報289号",
+   "url": "https://shousanji.com/blog/",
+   "desc": "",
+   "tid": "77"
+  },
+  {
+   "行": 712,
+   "cat": "houkoku",
+   "post_date": "2026-12-28",
+   "pref": "広島県",
+   "city": "広島市東区",
+   "temple": "正光寺",
+   "title": "白鵠会 定例会",
+   "url": "https://nakaso.info/blog/",
+   "desc": "報恩講をテーマに法話を行った定例会の報告",
+   "tid": "712"
+  },
+  {
+   "行": 476,
+   "cat": "jihou",
+   "post_date": "2026-12-28",
+   "pref": "大阪府",
+   "city": "堺市東区",
+   "temple": "因念寺",
+   "title": "令和9年 光雲1月号",
+   "url": "https://innenji.jp/info",
+   "desc": "",
+   "tid": "476"
+  },
+  {
+   "行": 446,
+   "cat": "houkoku",
+   "post_date": "2026-12-28",
+   "pref": "大阪府",
+   "city": "八尾市",
+   "temple": "光明寺",
+   "title": "第2回 音楽会を開催しました",
+   "url": "http://komyoji-yao.com/?cat=7",
+   "desc": "仏教講話や演奏を楽しむ音楽会を少人数で開き、地域の方も参加した報告",
+   "tid": "446"
+  },
+  {
+   "行": 359,
+   "cat": "jihou",
+   "post_date": "2026-12-28",
+   "pref": "滋賀県",
+   "city": "犬上郡豊郷町",
+   "temple": "覚浄寺",
+   "title": "334号 2027.1.1.",
+   "url": "https://www.kakujoji.com/複製-home",
+   "desc": "",
+   "tid": "359"
+  },
+  {
+   "行": 351,
+   "cat": "houwa",
+   "post_date": "2026-12-28",
+   "pref": "滋賀県",
+   "city": "東近江市",
+   "temple": "長泉寺",
+   "title": "そのままの救い",
+   "url": "https://zuikouchousen.com/archives/category/%e5%af%ba%e5%a0%b1",
+   "desc": "通勤のバイクで障害物に引き寄せられる体験から始まるおはなし",
+   "tid": "351"
+  },
+  {
+   "行": 216,
+   "cat": "houwa",
+   "post_date": "2026-12-28",
+   "pref": "埼玉県",
+   "city": "東松山市",
+   "temple": "西照寺",
+   "title": "クリーンセンター",
+   "url": "http://www.saisyoji.jp/%E8%A5%BF%E7%85%A7%E5%AF%BA%e3%80%80%E6%B3%95%E8%A9%B1%E4%BC%9A/",
+   "desc": "",
+   "tid": "216"
+  },
+  {
+   "行": 1208,
+   "cat": "houwa",
+   "post_date": "2026-12-28",
+   "pref": "広島県",
+   "city": "三次市",
+   "temple": "明照山法泉寺",
+   "title": "また新しい年が来ます ずっと前から私を照らしてくださる阿弥陀さま",
+   "url": "https://howsenji.com/",
+   "desc": "",
+   "tid": "1208"
+  },
+  {
+   "行": 1009,
+   "cat": "jihou",
+   "post_date": "2026-12-28",
+   "pref": "鹿児島県",
+   "city": "肝属郡南大隅町",
+   "temple": "称讃寺",
+   "title": "寺報289号",
+   "url": "https://shousanji.com/blog/",
+   "desc": "",
+   "tid": "1009"
+  },
   {
    "行": 629,
    "cat": "event",
@@ -40,6 +187,19 @@
    "desc": "寺を会場に、組が主催して開く仏教講演会の案内。テーマは浄土真宗と世のなりわい",
    "event_date": "2027-01-18",
    "tid": "570"
+  },
+  {
+   "行": 616,
+   "cat": "event",
+   "post_date": "2026-12-27",
+   "pref": "兵庫県",
+   "city": "たつの市",
+   "temple": "西福寺",
+   "title": "餅つき大会「もちもちてんぷる」",
+   "url": "https://saifuku-ji.com/category/nichijousahanji/",
+   "desc": "お寺で初めて開く餅つき大会。臼と杵でついた餅をみんなで食べる催し",
+   "event_date": "2027-01-05",
+   "tid": "616"
   },
   {
    "行": 38,
@@ -145,6 +305,18 @@
    "url": "https://enryu-temple.com/",
    "desc": "こども食堂の12月開催分の報告。クリスマスの時期の料理と会場の様子を写真で紹介",
    "tid": "459"
+  },
+  {
+   "行": 253,
+   "cat": "houkoku",
+   "post_date": "2026-12-27",
+   "pref": "静岡県",
+   "city": "静岡市葵区",
+   "temple": "教覚寺",
+   "title": "10代の会 忘年会",
+   "url": "https://kyogakuji.jp/",
+   "desc": "",
+   "tid": "253"
   },
   {
    "行": 915,
@@ -704,20 +876,6 @@
    "desc": "総代や役員が集まり、正月に本堂へ供える鏡餅をつく催し",
    "event_date": "2026-12-30",
    "tid": "350"
-  },
-  {
-   "行": 773,
-   "cat": "event",
-   "post_date": "2026-12-21",
-   "pref": "山口県",
-   "city": "下関市",
-   "temple": "暁雲寺",
-   "title": "試験点灯として境内の竹燈明を総点灯",
-   "url": "https://www.kyounji.com/お知らせ",
-   "desc": "境内に据えた160本余りの竹燈明を夜に試しに灯す。誰でも見学できる",
-   "event_date": "2026-12-21",
-   "event_until": "2026-12-28",
-   "tid": "773"
   },
   {
    "行": 973,
@@ -1921,18 +2079,6 @@
    "tid": "1"
   },
   {
-   "行": 973,
-   "cat": "houwa",
-   "post_date": "2026-12-10",
-   "pref": "大分県",
-   "city": "大分市",
-   "temple": "円光寺",
-   "title": "リハビリということ",
-   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
-   "desc": "報恩講参りでリハビリをするご門徒との話を通じ念仏のご縁をリハビリになぞらえた法話",
-   "tid": "973"
-  },
-  {
    "行": 873,
    "cat": "houwa",
    "post_date": "2026-12-10",
@@ -2080,18 +2226,6 @@
    "event_date": "2026-12-22",
    "event_until": "2027-01-31",
    "tid": "1130"
-  },
-  {
-   "行": 973,
-   "cat": "houwa",
-   "post_date": "2026-12-09",
-   "pref": "大分県",
-   "city": "大分市",
-   "temple": "円光寺",
-   "title": "新聞を読まない",
-   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
-   "desc": "ネット社会で新聞など紙媒体から離れていく現代の暮らしぶりを見つめる法話",
-   "tid": "973"
   },
   {
    "行": 873,
@@ -3095,54 +3229,6 @@
    "url": "http://imacoco.net/",
    "desc": "",
    "tid": "1197"
-  },
-  {
-   "行": 873,
-   "cat": "houwa",
-   "post_date": "2026-11-28",
-   "pref": "福岡県",
-   "city": "宗像市",
-   "temple": "西教寺",
-   "title": "報恩講 ― ご恩に気づかせていただく法要",
-   "url": "https://munakata-saikyouji.jp/category/uncategorized/",
-   "desc": "",
-   "tid": "873"
-  },
-  {
-   "行": 866,
-   "cat": "houkoku",
-   "post_date": "2026-11-28",
-   "pref": "福岡県",
-   "city": "福岡市南区",
-   "temple": "浄福寺",
-   "title": "本堂屋根 9",
-   "url": "https://jyoufukuji.com/",
-   "desc": "",
-   "tid": "866"
-  },
-  {
-   "行": 36,
-   "cat": "houwa",
-   "post_date": "2026-11-28",
-   "pref": "鹿児島県",
-   "city": "肝属郡肝付町",
-   "temple": "西方寺",
-   "title": "見えないけど確かにあるもの",
-   "url": "https://k-saihouji.or.jp/news/",
-   "desc": "目に見えるものだけを頼りにする私たちに、見えない阿弥陀さまのはたらきへの信頼を語る法話",
-   "tid": "36"
-  },
-  {
-   "行": 349,
-   "cat": "houkoku",
-   "post_date": "2026-11-28",
-   "pref": "滋賀県",
-   "city": "甲賀市",
-   "temple": "嚴浄寺",
-   "title": "明光寺（守山市）の報恩講に出講",
-   "url": "https://www.gonjohji.com/",
-   "desc": "守山市の明光寺の報恩講に出講し、ご縁ある御法中の参勤もあった",
-   "tid": "349"
   },
   {
    "行": 28,
