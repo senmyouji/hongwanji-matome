@@ -1,6 +1,146 @@
 {
- "updated": "2026-12-29T04:00:40",
+ "updated": "2026-12-30T04:00:42",
  "items": [
+  {
+   "行": 380,
+   "cat": "event",
+   "post_date": "2026-12-29",
+   "pref": "大阪府",
+   "city": "大阪市平野区",
+   "temple": "浄覚寺",
+   "title": "第7回 仏教文化講演会",
+   "url": "https://www.joukakuji.org/gyoji.html",
+   "desc": "本願寺で浄書を務める講師を迎え、法語の解説を聞いて学ぶ書道研修会",
+   "event_date": "2027-02-14",
+   "tid": "380"
+  },
+  {
+   "行": 821,
+   "cat": "event",
+   "post_date": "2026-12-29",
+   "pref": "高知県",
+   "city": "宿毛市",
+   "temple": "清宝寺",
+   "title": "2027年2月仏教クラスのお知らせ",
+   "url": "https://seihoji.com/news/",
+   "desc": "",
+   "event_date": "2027-02-01",
+   "event_until": "2027-02-28",
+   "tid": "821"
+  },
+  {
+   "行": 710,
+   "cat": "event",
+   "post_date": "2026-12-29",
+   "pref": "広島県",
+   "city": "安芸郡坂町",
+   "temple": "西林寺",
+   "title": "寺ヨガ教室",
+   "url": "https://sairinji.or.jp/",
+   "desc": "",
+   "event_date": "2027-01-26",
+   "tid": "710"
+  },
+  {
+   "行": 134,
+   "cat": "event",
+   "post_date": "2026-12-29",
+   "pref": "東京都",
+   "city": "八王子市",
+   "temple": "誓願寺",
+   "title": "令和9年1月・2月の行事予定",
+   "url": "https://seiganji.tokyo/event_cat/houyou",
+   "desc": "1月から2月にかけての写経会・法話会・新年会などの行事予定",
+   "event_date": "2027-01-08",
+   "event_until": "2027-02-28",
+   "tid": "134"
+  },
+  {
+   "行": 627,
+   "cat": "event",
+   "post_date": "2026-12-29",
+   "pref": "島根県",
+   "city": "松江市",
+   "temple": "明宗寺",
+   "title": "2027(令和9)年 1月の行事",
+   "url": "http://www.myoshuji.or.jp/",
+   "desc": "",
+   "event_date": "2027-01-01",
+   "event_until": "2027-01-31",
+   "tid": "627"
+  },
+  {
+   "行": 451,
+   "cat": "houwa",
+   "post_date": "2026-12-29",
+   "pref": "大阪府",
+   "city": "柏原市",
+   "temple": "西法寺",
+   "title": "2027年1月の法話",
+   "url": "http://saihou-ji.com/houwa_new.html",
+   "desc": "法語カレンダー1月のことばをご縁に、仏法に遇えることの難しさと喜びを味わう法話",
+   "tid": "451"
+  },
+  {
+   "行": 451,
+   "cat": "houkoku",
+   "post_date": "2026-12-29",
+   "pref": "大阪府",
+   "city": "柏原市",
+   "temple": "西法寺",
+   "title": "12月の涅槃会法座",
+   "url": "http://saihou-ji.com/",
+   "desc": "",
+   "tid": "451"
+  },
+  {
+   "行": 380,
+   "cat": "jihou",
+   "post_date": "2026-12-29",
+   "pref": "大阪府",
+   "city": "大阪市平野区",
+   "temple": "浄覚寺",
+   "title": "【じゅこう 第93号】",
+   "url": "https://www.joukakuji.org/",
+   "desc": "",
+   "tid": "380"
+  },
+  {
+   "行": 354,
+   "cat": "houkoku",
+   "post_date": "2026-12-29",
+   "pref": "滋賀県",
+   "city": "彦根市",
+   "temple": "純正寺",
+   "title": "年末恒例のお餅つき",
+   "url": "https://www.jyunshouji.com/",
+   "desc": "子どもから大人まで集い、年末の恒例行事としてにぎやかにお餅つきをした報告",
+   "tid": "354"
+  },
+  {
+   "行": 25,
+   "cat": "houkoku",
+   "post_date": "2026-12-29",
+   "pref": "北海道",
+   "city": "札幌市西区",
+   "temple": "大念寺",
+   "title": "年末年始のお参りについて",
+   "url": "https://dainenji.org//news",
+   "desc": "大雪で境内の駐車スペースが少なく、排雪作業が済むまで納骨堂参拝は注意が必要との連絡",
+   "tid": "25"
+  },
+  {
+   "行": 200,
+   "cat": "houkoku",
+   "post_date": "2026-12-29",
+   "pref": "栃木県",
+   "city": "那須郡那珂川町",
+   "temple": "慈願寺",
+   "title": "「オバマの否定」",
+   "url": "http://jiganji.exblog.jp/i3/",
+   "desc": "テレビ番組での解説を引き、キューバをめぐる米国の政策への見方に触れた随想",
+   "tid": "200"
+  },
   {
    "行": 119,
    "cat": "event",
@@ -65,6 +205,18 @@
    "tid": "712"
   },
   {
+   "行": 512,
+   "cat": "houkoku",
+   "post_date": "2026-12-28",
+   "pref": "奈良県",
+   "city": "香芝市",
+   "temple": "西方寺",
+   "title": "元旦準備",
+   "url": "https://nara-saihouji.net/blog/",
+   "desc": "",
+   "tid": "512"
+  },
+  {
    "行": 476,
    "cat": "jihou",
    "post_date": "2026-12-28",
@@ -113,6 +265,18 @@
    "tid": "351"
   },
   {
+   "行": 253,
+   "cat": "houkoku",
+   "post_date": "2026-12-28",
+   "pref": "静岡県",
+   "city": "静岡市葵区",
+   "temple": "教覚寺",
+   "title": "2026年教覚寺5大ニュース第5位＆第4位",
+   "url": "https://kyogakuji.jp/",
+   "desc": "住職が選ぶ寺の今年の出来事ランキングのうち、第5位と第4位を紹介する年末企画",
+   "tid": "253"
+  },
+  {
    "行": 216,
    "cat": "houwa",
    "post_date": "2026-12-28",
@@ -135,6 +299,18 @@
    "url": "https://howsenji.com/",
    "desc": "",
    "tid": "1208"
+  },
+  {
+   "行": 1070,
+   "cat": "houwa",
+   "post_date": "2026-12-28",
+   "pref": "富山県",
+   "city": "氷見市",
+   "temple": "専徳寺",
+   "title": "アミダルマロード",
+   "url": "https://sentokuji.net/news/archive/?cat=115",
+   "desc": "",
+   "tid": "1070"
   },
   {
    "行": 1009,
@@ -950,18 +1126,6 @@
    "tid": "310"
   },
   {
-   "行": 216,
-   "cat": "houwa",
-   "post_date": "2026-12-21",
-   "pref": "埼玉県",
-   "city": "東松山市",
-   "temple": "西照寺",
-   "title": "積雪も大したことなく",
-   "url": "http://www.saisyoji.jp/%E8%A5%BF%E7%85%A7%E5%AF%BA%e3%80%80%E6%B3%95%E8%A9%B1%E4%BC%9A/",
-   "desc": "",
-   "tid": "216"
-  },
-  {
    "行": 165,
    "cat": "houwa",
    "post_date": "2026-12-21",
@@ -1266,18 +1430,6 @@
    "tid": "752"
   },
   {
-   "行": 253,
-   "cat": "houkoku",
-   "post_date": "2026-12-18",
-   "pref": "静岡県",
-   "city": "静岡市葵区",
-   "temple": "教覚寺",
-   "title": "住職総参拝",
-   "url": "https://kyogakuji.jp/",
-   "desc": "京都の西本願寺で開かれた住職総参拝に、全国から住職らが集まった報告",
-   "tid": "253"
-  },
-  {
    "行": 131,
    "cat": "houwa",
    "post_date": "2026-12-18",
@@ -1547,18 +1699,6 @@
    "url": "http://www.ecoji.org/",
    "desc": "月刊住職12月号の巻頭グラビアに住職のスマート法語の取組みが掲載された",
    "tid": "450"
-  },
-  {
-   "行": 401,
-   "cat": "houkoku",
-   "post_date": "2026-12-16",
-   "pref": "大阪府",
-   "city": "豊中市",
-   "temple": "西法寺",
-   "title": "2026年結びのご法座",
-   "url": "https://saihou-ji.or.jp/",
-   "desc": "2026年最後の定例法座をお勤めし、ご縁くださった皆さまへの感謝を記した",
-   "tid": "401"
   },
   {
    "行": 386,
@@ -2264,20 +2404,6 @@
    "tid": "1067"
   },
   {
-   "行": 829,
-   "cat": "event",
-   "post_date": "2026-12-08",
-   "pref": "愛媛県",
-   "city": "今治市",
-   "temple": "常高寺",
-   "title": "12月のお寺ワークショップのご案内",
-   "url": "https://jokoji.info/top/gyojievent/",
-   "desc": "お寺ヨガやリップクリーム作り、PPバッグ作りの教室を12月に開く予定をまとめた案内",
-   "event_date": "2026-12-18",
-   "event_until": "2026-12-31",
-   "tid": "829"
-  },
-  {
    "行": 868,
    "cat": "houwa",
    "post_date": "2026-12-08",
@@ -2445,6 +2571,18 @@
    "desc": "",
    "event_date": "2027-06-01",
    "tid": "955"
+  },
+  {
+   "行": 772,
+   "cat": "houwa",
+   "post_date": "2026-12-04",
+   "pref": "山口県",
+   "city": "下関市",
+   "temple": "光明寺",
+   "title": "わたしは 出会った人の数だけ いのちの輝きに出会ってきた",
+   "url": "http://komyouji.com/category/hougocalender",
+   "desc": "",
+   "tid": "772"
   },
   {
    "行": 749,
@@ -3183,54 +3321,6 @@
    "tid": "882"
   },
   {
-   "行": 973,
-   "cat": "houwa",
-   "post_date": "2026-11-29",
-   "pref": "大分県",
-   "city": "大分市",
-   "temple": "円光寺",
-   "title": "お念仏が出てくださる",
-   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
-   "desc": "",
-   "tid": "973"
-  },
-  {
-   "行": 749,
-   "cat": "houkoku",
-   "post_date": "2026-11-29",
-   "pref": "広島県",
-   "city": "広島市安佐北区",
-   "temple": "順教寺",
-   "title": "わが家の柿しぶ抜きレポート！気になる結果はいかに？",
-   "url": "https://jyunkyouji.com/news1/",
-   "desc": "",
-   "tid": "749"
-  },
-  {
-   "行": 36,
-   "cat": "houwa",
-   "post_date": "2026-11-29",
-   "pref": "鹿児島県",
-   "city": "肝属郡肝付町",
-   "temple": "西方寺",
-   "title": "先だって往った方を思う",
-   "url": "https://k-saihouji.or.jp/news/",
-   "desc": "大切な方を先に見送った後の悲しみに寄り添い、念仏のはたらきを説く法話",
-   "tid": "36"
-  },
-  {
-   "行": 1197,
-   "cat": "houkoku",
-   "post_date": "2026-11-29",
-   "pref": "島根県",
-   "city": "大田市",
-   "temple": "温泉津・西楽寺",
-   "title": "県外ご門徒へのおまいり",
-   "url": "http://imacoco.net/",
-   "desc": "",
-   "tid": "1197"
-  },
-  {
    "行": 28,
    "cat": "jihou",
    "post_date": "2026-11-28",
@@ -3397,19 +3487,6 @@
    "desc": "",
    "event_date": "2027-04-04",
    "tid": "553"
-  },
-  {
-   "行": 184,
-   "cat": "event",
-   "post_date": "2026-11-18",
-   "pref": "茨城県",
-   "city": "水戸市",
-   "temple": "安樂寺",
-   "title": "安楽寺婦人会納会旅行",
-   "url": "https://www.anrakuji-mito.net/",
-   "desc": "",
-   "event_date": "2026-12-29",
-   "tid": "184"
   },
   {
    "行": 1070,
