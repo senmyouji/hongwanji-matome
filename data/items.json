@@ -1,6 +1,184 @@
 {
- "updated": "2027-01-01T04:00:40",
+ "updated": "2027-01-02T04:00:39",
  "items": [
+  {
+   "行": 508,
+   "cat": "event",
+   "post_date": "2027-01-01",
+   "pref": "奈良県",
+   "city": "磯城郡田原本町",
+   "temple": "淨照寺",
+   "title": "正信偈和讃講読",
+   "url": "https://jsj.jp/list/gyouji.php?nendo=0",
+   "desc": "",
+   "event_date": "2027-01-27",
+   "tid": "508"
+  },
+  {
+   "行": 508,
+   "cat": "event",
+   "post_date": "2027-01-01",
+   "pref": "奈良県",
+   "city": "磯城郡田原本町",
+   "temple": "淨照寺",
+   "title": "古文書講座",
+   "url": "https://jsj.jp/list/gyouji.php?nendo=0",
+   "desc": "",
+   "event_date": "2027-01-20",
+   "event_until": "2027-02-17",
+   "tid": "508"
+  },
+  {
+   "行": 508,
+   "cat": "event",
+   "post_date": "2027-01-01",
+   "pref": "奈良県",
+   "city": "磯城郡田原本町",
+   "temple": "淨照寺",
+   "title": "福市場主催 うたカフェ",
+   "url": "https://jsj.jp/list/gyouji.php?nendo=0",
+   "desc": "",
+   "event_date": "2027-01-14",
+   "event_until": "2027-03-04",
+   "tid": "508"
+  },
+  {
+   "行": 35,
+   "cat": "event",
+   "post_date": "2027-01-01",
+   "pref": "北海道",
+   "city": "旭川市",
+   "temple": "本誓寺",
+   "title": "「絵てがみ遊び」",
+   "url": "https://www.honseiji.jp/",
+   "desc": "",
+   "event_date": "2027-01-12",
+   "event_until": "2027-03-12",
+   "tid": "35"
+  },
+  {
+   "行": 388,
+   "cat": "event",
+   "post_date": "2027-01-01",
+   "pref": "大阪府",
+   "city": "大阪市此花区",
+   "temple": "西法寺",
+   "title": "仏教婦人会新年会",
+   "url": "https://saihouji.org/entry6.html",
+   "desc": "仏教婦人会の会員が集う新年会。この月は定例法座が休みとなる",
+   "event_date": "2027-01-10",
+   "tid": "388"
+  },
+  {
+   "行": 200,
+   "cat": "event",
+   "post_date": "2027-01-01",
+   "pref": "栃木県",
+   "city": "那須郡那珂川町",
+   "temple": "慈願寺",
+   "title": "2027（令和9）年 慈願寺行事予定",
+   "url": "http://jiganji.exblog.jp/i3/",
+   "desc": "元旦会や御正忌法座のほか、組の研修会・公開講座・念仏奉仕団などを並べた年間予定",
+   "event_date": "2027-01-01",
+   "event_until": "2027-06-26",
+   "tid": "200"
+  },
+  {
+   "行": 405,
+   "cat": "jihou",
+   "post_date": "2027-01-01",
+   "pref": "大阪府",
+   "city": "池田市",
+   "temple": "正福寺",
+   "title": "2027年1月号",
+   "url": "http://namosquare.org/onstage/onstage.html",
+   "desc": "身の回りの物を捨てる断捨離と、墓や仏壇など受け継ぐべき心の大切さを語る巻頭文",
+   "tid": "405"
+  },
+  {
+   "行": 386,
+   "cat": "houkoku",
+   "post_date": "2027-01-01",
+   "pref": "大阪府",
+   "city": "大阪市福島区",
+   "temple": "円満寺",
+   "title": "除夜会・除夜の鐘・修正会’27のご報告",
+   "url": "https://fukusima-enmanji.org/",
+   "desc": "",
+   "tid": "386"
+  },
+  {
+   "行": 386,
+   "cat": "houwa",
+   "post_date": "2027-01-01",
+   "pref": "大阪府",
+   "city": "大阪市福島区",
+   "temple": "円満寺",
+   "title": "新しい年を迎えて",
+   "url": "https://fukusima-enmanji.org/?cat=3",
+   "desc": "",
+   "tid": "386"
+  },
+  {
+   "行": 374,
+   "cat": "houwa",
+   "post_date": "2027-01-01",
+   "pref": "大阪府",
+   "city": "大阪市生野区",
+   "temple": "幸教寺",
+   "title": "2027年 新年のご挨拶｜AI時代だからこそ、慈悲の実践を",
+   "url": "https://koukyouji.online/blog/",
+   "desc": "",
+   "tid": "374"
+  },
+  {
+   "行": 213,
+   "cat": "houkoku",
+   "post_date": "2027-01-01",
+   "pref": "埼玉県",
+   "city": "新座市",
+   "temple": "教念寺",
+   "title": "除夜会（令和8年12月31日）",
+   "url": "https://www.kyonenji.jp/annual_event/",
+   "desc": "雨のため屋外の焚火は取りやめ、夜更けのおつとめと年越しの鐘つきを行った報告",
+   "tid": "213"
+  },
+  {
+   "行": 185,
+   "cat": "houwa",
+   "post_date": "2027-01-01",
+   "pref": "茨城県",
+   "city": "那珂市",
+   "temple": "上宮寺",
+   "title": "令和9年1月の掲示板",
+   "url": "https://jyouguji.org/news.html",
+   "desc": "",
+   "tid": "185"
+  },
+  {
+   "行": 185,
+   "cat": "houkoku",
+   "post_date": "2027-01-01",
+   "pref": "茨城県",
+   "city": "那珂市",
+   "temple": "上宮寺",
+   "title": "令和8年除夜会・令和9年修正会法要営まれる",
+   "url": "https://jyouguji.org/news.html",
+   "desc": "大晦日の夜に鐘つきの除夜会を勤め、年明けの修正会にも多くの門信徒が参拝した報告",
+   "tid": "185"
+  },
+  {
+   "行": 131,
+   "cat": "houwa",
+   "post_date": "2027-01-01",
+   "pref": "東京都",
+   "city": "小平市",
+   "temple": "照恩寺",
+   "title": "今年も、よい年でありますように|私の知らない私の話",
+   "url": "https://www.shouonji.jp/blog/",
+   "desc": "",
+   "tid": "131"
+  },
   {
    "行": 478,
    "cat": "event",
@@ -102,6 +280,30 @@
    "url": "https://senkyoji.com/?cat=6",
    "desc": "",
    "tid": "661"
+  },
+  {
+   "行": 29,
+   "cat": "houwa",
+   "post_date": "2026-12-31",
+   "pref": "北海道",
+   "city": "江別市",
+   "temple": "真願寺",
+   "title": "令和9年年頭 住職の書",
+   "url": "https://singanji.com/archives/1687.html",
+   "desc": "",
+   "tid": "29"
+  },
+  {
+   "行": 253,
+   "cat": "houkoku",
+   "post_date": "2026-12-31",
+   "pref": "静岡県",
+   "city": "静岡市葵区",
+   "temple": "教覚寺",
+   "title": "2026年教覚寺5大ニュース第1位",
+   "url": "https://kyogakuji.jp/",
+   "desc": "年の最終日にも葬儀の勤行があり、今年の法務がすべて終わったという一年の締めくくり",
+   "tid": "253"
   },
   {
    "行": 216,
@@ -676,20 +878,6 @@
    "tid": "38"
   },
   {
-   "行": 1179,
-   "cat": "event",
-   "post_date": "2026-12-27",
-   "pref": "大阪府",
-   "city": "岸和田市",
-   "temple": "西性寺",
-   "title": "除夜の鐘 元旦会 お年玉抽選会",
-   "url": "http://saishoji.com/",
-   "desc": "",
-   "event_date": "2026-12-31",
-   "event_until": "2027-01-01",
-   "tid": "1179"
-  },
-  {
    "行": 973,
    "cat": "houwa",
    "post_date": "2026-12-27",
@@ -724,32 +912,6 @@
    "url": "https://enryu-temple.com/",
    "desc": "こども食堂の12月開催分の報告。クリスマスの時期の料理と会場の様子を写真で紹介",
    "tid": "459"
-  },
-  {
-   "行": 253,
-   "cat": "houkoku",
-   "post_date": "2026-12-27",
-   "pref": "静岡県",
-   "city": "静岡市葵区",
-   "temple": "教覚寺",
-   "title": "10代の会 忘年会",
-   "url": "https://kyogakuji.jp/",
-   "desc": "",
-   "tid": "253"
-  },
-  {
-   "行": 915,
-   "cat": "event",
-   "post_date": "2026-12-26",
-   "pref": "福岡県",
-   "city": "大牟田市",
-   "temple": "明行寺",
-   "title": "年末年始の行事予定 竹灯籠作り・除夜会・元旦会",
-   "url": "https://www.myogyoji1620.com/複製-日曜お朝勤の配信アーカイブ-10分法話-今週の一曲",
-   "desc": "年末年始に竹灯籠を作り、除夜会と元旦会を勤める一連の行事の案内",
-   "event_date": "2026-12-30",
-   "event_until": "2027-01-01",
-   "tid": "915"
   },
   {
    "行": 973,
@@ -910,18 +1072,6 @@
    "url": "https://www.saikouji-wakkanai.jp/weblog/",
    "desc": "年内最後の総代会を終え、報恩講の報告や次年度の役員改選を話し合った",
    "tid": "60"
-  },
-  {
-   "行": 216,
-   "cat": "houwa",
-   "post_date": "2026-12-25",
-   "pref": "埼玉県",
-   "city": "東松山市",
-   "temple": "西照寺",
-   "title": "お風呂の大掃除",
-   "url": "http://www.saisyoji.jp/%E8%A5%BF%E7%85%A7%E5%AF%BA%e3%80%80%E6%B3%95%E8%A9%B1%E4%BC%9A/",
-   "desc": "",
-   "tid": "216"
   },
   {
    "行": 1067,
@@ -1218,20 +1368,6 @@
    "desc": "",
    "event_date": "2027-03-21",
    "tid": "4"
-  },
-  {
-   "行": 1067,
-   "cat": "event",
-   "post_date": "2026-12-21",
-   "pref": "富山県",
-   "city": "氷見市",
-   "temple": "乗福寺",
-   "title": "お寺で鐘撞き",
-   "url": "https://joufukuji.jimdofree.com/",
-   "desc": "大晦日と元日の午後、お勤めをして梵鐘を撞く。真宗での鐘の意味も紹介",
-   "event_date": "2026-12-31",
-   "event_until": "2027-01-01",
-   "tid": "1067"
   },
   {
    "行": 973,
@@ -1594,20 +1730,6 @@
    "tid": "1077"
   },
   {
-   "行": 29,
-   "cat": "event",
-   "post_date": "2026-12-17",
-   "pref": "北海道",
-   "city": "江別市",
-   "temple": "真願寺",
-   "title": "除夜会～除夜の鐘～元旦会 ご案内",
-   "url": "https://singanji.com/archives/1687.html",
-   "desc": "除夜会と除夜の鐘撞きに加え元旦の法要も行う年越し行事",
-   "event_date": "2026-12-31",
-   "event_until": "2027-01-01",
-   "tid": "29"
-  },
-  {
    "行": 973,
    "cat": "houwa",
    "post_date": "2026-12-17",
@@ -1763,18 +1885,6 @@
    "url": "https://takeikoutokuji.com/",
    "desc": "",
    "tid": "1244"
-  },
-  {
-   "行": 1067,
-   "cat": "houwa",
-   "post_date": "2026-12-16",
-   "pref": "富山県",
-   "city": "氷見市",
-   "temple": "乗福寺",
-   "title": "慈光 はるかに かぶらしめ",
-   "url": "https://joufukuji.jimdofree.com/ブログ/",
-   "desc": "浄土和讃の一首をとりあげ、阿弥陀仏の光が届く先で喜びが生まれると味わう",
-   "tid": "1067"
   },
   {
    "行": 186,
@@ -1998,20 +2108,6 @@
    "tid": "115"
   },
   {
-   "行": 185,
-   "cat": "event",
-   "post_date": "2026-12-13",
-   "pref": "茨城県",
-   "city": "那珂市",
-   "temple": "上宮寺",
-   "title": "年末年始の行事予定について",
-   "url": "https://jyouguji.org/",
-   "desc": "",
-   "event_date": "2026-12-31",
-   "event_until": "2027-01-01",
-   "tid": "185"
-  },
-  {
    "行": 973,
    "cat": "houwa",
    "post_date": "2026-12-13",
@@ -2124,18 +2220,6 @@
    "tid": "982"
   },
   {
-   "行": 973,
-   "cat": "houwa",
-   "post_date": "2026-12-11",
-   "pref": "大分県",
-   "city": "大分市",
-   "temple": "円光寺",
-   "title": "「正義なくして平和はない」",
-   "url": "https://j-enkouji.jp/files/rss/block75.xml?1785337868",
-   "desc": "ノーベル平和賞の話題を手がかりに、力の支配ではなく法の支配による平和を語る法話",
-   "tid": "973"
-  },
-  {
    "行": 873,
    "cat": "houwa",
    "post_date": "2026-12-11",
@@ -2206,18 +2290,6 @@
    "url": "https://myouenji.info/",
    "desc": "",
    "tid": "191"
-  },
-  {
-   "行": 1067,
-   "cat": "houwa",
-   "post_date": "2026-12-11",
-   "pref": "富山県",
-   "city": "氷見市",
-   "temple": "乗福寺",
-   "title": "道光明朗 超絶せり",
-   "url": "https://joufukuji.jimdofree.com/ブログ/",
-   "desc": "浄土和讃第九「清浄光仏」の解説。阿弥陀仏の光に照らされた者は業垢が除かれさとりを開くと説く",
-   "tid": "1067"
   },
   {
    "行": 1,
@@ -2378,18 +2450,6 @@
    "url": "https://munakata-saikyouji.jp/category/uncategorized/",
    "desc": "",
    "tid": "873"
-  },
-  {
-   "行": 1067,
-   "cat": "houwa",
-   "post_date": "2026-12-09",
-   "pref": "富山県",
-   "city": "氷見市",
-   "temple": "乗福寺",
-   "title": "仏光照曜 最第一",
-   "url": "https://joufukuji.jimdofree.com/ブログ/",
-   "desc": "阿弥陀仏の光が最もすぐれ、地獄・餓鬼・畜生の闇を破るはたらきを和讃から味わう",
-   "tid": "1067"
   },
   {
    "行": 868,
@@ -2621,30 +2681,6 @@
    "tid": "36"
   },
   {
-   "行": 1025,
-   "cat": "houwa",
-   "post_date": "2026-12-04",
-   "pref": "鹿児島県",
-   "city": "曽於市",
-   "temple": "覺照寺",
-   "title": "すすはらい",
-   "url": "http://kakushoji.9syu.net/",
-   "desc": "",
-   "tid": "1025"
-  },
-  {
-   "行": 1024,
-   "cat": "houwa",
-   "post_date": "2026-12-04",
-   "pref": "鹿児島県",
-   "city": "曽於市",
-   "temple": "覚照寺",
-   "title": "すすはらい",
-   "url": "https://www.kakusho.org/",
-   "desc": "",
-   "tid": "1024"
-  },
-  {
    "行": 741,
    "cat": "event",
    "post_date": "2026-12-03",
@@ -2770,54 +2806,6 @@
    "event_date": "2027-01-01",
    "event_until": "2027-01-22",
    "tid": "253"
-  },
-  {
-   "行": 873,
-   "cat": "houwa",
-   "post_date": "2026-12-02",
-   "pref": "福岡県",
-   "city": "宗像市",
-   "temple": "西教寺",
-   "title": "法事って、亡くなった人のためにしてあげるものじゃないの？",
-   "url": "https://munakata-saikyouji.jp/",
-   "desc": "",
-   "tid": "873"
-  },
-  {
-   "行": 36,
-   "cat": "houwa",
-   "post_date": "2026-12-02",
-   "pref": "鹿児島県",
-   "city": "肝属郡肝付町",
-   "temple": "西方寺",
-   "title": "仏教に救われていく",
-   "url": "https://k-saihouji.or.jp/news/",
-   "desc": "仏教に救われるとはどういうことかを問い直す法話",
-   "tid": "36"
-  },
-  {
-   "行": 320,
-   "cat": "houkoku",
-   "post_date": "2026-12-02",
-   "pref": "三重県",
-   "city": "三重郡川越町",
-   "temple": "光林寺",
-   "title": "令和8年11月30日、12月1日に報恩講を勤修いたしました",
-   "url": "https://mie-kourinji.com/",
-   "desc": "",
-   "tid": "320"
-  },
-  {
-   "行": 310,
-   "cat": "houkoku",
-   "post_date": "2026-12-02",
-   "pref": "岐阜県",
-   "city": "安八郡神戸町",
-   "temple": "性顕寺",
-   "title": "師走が始まりました",
-   "url": "https://xn--detz0h097d.jp/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-   "desc": "報恩講前の年行事集会が暖かい師走初日に行われた様子",
-   "tid": "310"
   },
   {
    "行": 362,
@@ -2958,19 +2946,6 @@
    "tid": "217"
   },
   {
-   "行": 821,
-   "cat": "event",
-   "post_date": "2026-11-25",
-   "pref": "高知県",
-   "city": "宿毛市",
-   "temple": "清宝寺",
-   "title": "2027年1月金曜メディテーション",
-   "url": "https://seihoji.com/news/",
-   "desc": "",
-   "event_date": "2027-01-01",
-   "tid": "821"
-  },
-  {
    "行": 876,
    "cat": "jihou",
    "post_date": "2026-11-25",
@@ -3034,19 +3009,6 @@
    "event_date": "2027-01-03",
    "event_until": "2027-01-16",
    "tid": "773"
-  },
-  {
-   "行": 254,
-   "cat": "event",
-   "post_date": "2026-11-23",
-   "pref": "静岡県",
-   "city": "静岡市清水区",
-   "temple": "妙生寺",
-   "title": "お寺でコンサート",
-   "url": "https://myousyouji.jimdofree.com/行事報告-ブログ/",
-   "desc": "フルートと電子ピアノの演奏会で55名が参加し、20曲が演奏された",
-   "event_date": "2027-01-01",
-   "tid": "254"
   },
   {
    "行": 553,
@@ -3125,18 +3087,6 @@
    "desc": "1月22日開催の恒例新年の集い。食事や出し物などで楽しむ内容で、今回が最後の開催。",
    "event_date": "2027-01-22",
    "tid": "660"
-  },
-  {
-   "行": 405,
-   "cat": "jihou",
-   "post_date": "2026-11-02",
-   "pref": "大阪府",
-   "city": "池田市",
-   "temple": "正福寺",
-   "title": "2026年11月号",
-   "url": "http://namosquare.org/onstage/onstage.html",
-   "desc": "寺報11月号。老いによる体の不調を嘆く日々のなかに、老いることの有り難さを見いだしていく随想を載せる。",
-   "tid": "405"
   }
  ]
 }
